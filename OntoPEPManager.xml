@@ -1,0 +1,3208 @@
+<?xml version="1.0"?>
+<Ontology xmlns="http://www.w3.org/2002/07/owl#"
+     xml:base="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     ontologyIRI="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26">
+    <Prefix name="" IRI="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26/"/>
+    <Prefix name="owl" IRI="http://www.w3.org/2002/07/owl#"/>
+    <Prefix name="rdf" IRI="http://www.w3.org/1999/02/22-rdf-syntax-ns#"/>
+    <Prefix name="xml" IRI="http://www.w3.org/XML/1998/namespace"/>
+    <Prefix name="xsd" IRI="http://www.w3.org/2001/XMLSchema#"/>
+    <Prefix name="rdfs" IRI="http://www.w3.org/2000/01/rdf-schema#"/>
+    <Prefix name="untitled-ontology-26" IRI="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#"/>
+    <Declaration>
+        <Class IRI="#AcessoAoDado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AgenteDeTratamento"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AssinaturaDigital"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AtencaoPrimariaASaude"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AtividadeClinica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Ator"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Auditoria"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Autenticacao"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Autenticidade"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AutonomiaMedica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#AutoridadeNacionalDeProtecaoDeDados"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#BancoDeDados"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Blockchain"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CertificadoDigital"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CodigoDeEticaMedica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CodigoInternacionalDeDoencasCid"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#CompartilhamentoDeDado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ComunicacaoClinica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ComunicacaoMultiprofissional"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Confidencialidade"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Consentimento"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ContratoDigital"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Controlador"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Criptografia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Dado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DadoAnonimizado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DadoPessoal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DadoPessoalSensivel"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DadoPseudonimizado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DadosClinicos"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DigitalizacaoDeDocumento"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Documento"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DocumentoMultimidia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#DocumentoRegulador"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Encarregado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Ethereum"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EticaMedica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#EvidenciasEmSaude"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GestaoDaInformacao"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#GestaoDeDado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InformacaoClinica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Integridade"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Interoperabilidade"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#InventarioDeDadoPessoal"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#LeiGeralDeProtecaoDeDadosPessoais"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Operador"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Paciente"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PesquisaClinica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PesquisaEmSaude"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PessoaFisica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PessoaJuridica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PoliticaDePrivacidade"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PreservacaoEletronica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#PrivacyByDesign"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ProfissionalDeSaude"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ProtecaoDeDado"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RegistroEletronicoDaHistoriaClinica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RelacaoMedicoPaciente"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#RelatorioDeImpactoAProtecaoDeDados"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#ResponsabilidadeDeGuardaDoProntuario"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SegurancaDaInformacao"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SigiloDeDados"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SigiloMedico"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SigiloProfissional"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SistemaDeInformacao"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SistemaDeInformacaoDaAtencaoBasica"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SistemaDeInformacoesEmSaude"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#SmartContract"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TermoDeUso"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#Transparencia"/>
+    </Declaration>
+    <Declaration>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#armazena"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#armazenadoEm"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#assegura"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#asseguraGuardaDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#autentica"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#autoriza"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#disponibilizaInformacao"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#documentaInformacaoDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#documentadaEm"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#eAtribuidoA"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#eProprietarioDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#eProtegidoPor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#eResponsabilidadeDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#eResponsavelPor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#eTitularDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#elaboraRelatorioDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#estabeleceRegrasPara"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#executadoEm"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#exigeConsentimento"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#fiscaliza"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#fornece"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#garante"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#mantemSigiloDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#monitoraTratamentoDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#permite"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#permitir"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#registraDadosEm"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#registraInformacao"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#reguladaPor"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#sujeItaA"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#supervisionaTratamentoDe"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#trata"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#valida"/>
+    </Declaration>
+    <Declaration>
+        <ObjectProperty IRI="#verifica"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataAtualizacao"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataAuditoria"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataColeta"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataConsentimento"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataCriacao"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataFornecimento"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataImplantacao"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataNascimento"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#dataValidade"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#especialidade"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#formatoDoArquivo"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#genero"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#idProntuario"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#nome"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#numeroProtocolo"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#numeroRegistroProfissional"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#possuiAssinaturaDigital"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#resolucao"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#tamanhoArquivo"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#temDataAuditoria"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#temIDProntuario"/>
+    </Declaration>
+    <Declaration>
+        <DataProperty IRI="#versao"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ANPD"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AnamneseJoaoSilva001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#AutorizacaoUsoDadosPesquisaProjetoAlfa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cid10I10HipertensaoEssencial"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#Cid119B710DiabetesMellitusTipo1"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ConsentimentoJoaoSilvaTratamentoDados20240301"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ContratoPrestacaoServicosMedicosNumero2024Xyz"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DiagnosticoHipertensaoArterialCid110"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DrCarlosAlmeida"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#DrJulianaMendesCrmmg67890"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#EletrocardiogramaMariaSouza20230901"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#EmailMariaSilva"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#EnfRobertaCostaCoreNsp123456"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#FotoLesaoCutaneaConsultaZ"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#GlicemiaJejum95MgdlExame456"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#HospitalRegionalAlfa"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#IdpGovBr"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#LogRegistro001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#MariaSilva"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PoliticaPrivacidadeClinicaXyzv12023"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#PressaoArterial120x80MmhgConsulta01"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#ProntuarioMariaSilva"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RadiografiaToraxJoaoSilva20231015"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RelatorioImpacto2024001"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#RessonanciamagneticaCerebralpacienteY"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#SisHospitalClinicas"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TermoConsentimentoCirurgiaPacienteId55520231101"/>
+    </Declaration>
+    <Declaration>
+        <NamedIndividual IRI="#TermoUsoAppSaudeDigitalV21"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#classesDeUsuarios"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#delimitacaoDoEscopoDeCobertura"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#dominio"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#grauDeFormalidade"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#propositoGeral"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#tipoDaOntologia"/>
+    </Declaration>
+    <Declaration>
+        <AnnotationProperty IRI="#usoPretendido"/>
+    </Declaration>
+    <Declaration>
+        <Datatype abbreviatedIRI="xsd:date"/>
+    </Declaration>
+    <EquivalentClasses>
+        <Class IRI="#Auditoria"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#SegurancaDaInformacao"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#verifica"/>
+                <Class IRI="#Integridade"/>
+            </ObjectSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#temDataAuditoria"/>
+                <Datatype abbreviatedIRI="xsd:date"/>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#DadoPessoal"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#Dado"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#eAtribuidoA"/>
+                <Class IRI="#PessoaFisica"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#Paciente"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#PessoaFisica"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#eTitularDe"/>
+                <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+            </ObjectSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#temIDProntuario"/>
+                <Datatype abbreviatedIRI="xsd:string"/>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#PessoaFisica"/>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#especialidade"/>
+                <Datatype abbreviatedIRI="xsd:string"/>
+            </DataSomeValuesFrom>
+            <DataSomeValuesFrom>
+                <DataProperty IRI="#numeroRegistroProfissional"/>
+                <Datatype abbreviatedIRI="xsd:string"/>
+            </DataSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <EquivalentClasses>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+        <ObjectIntersectionOf>
+            <Class IRI="#AtividadeClinica"/>
+            <ObjectSomeValuesFrom>
+                <ObjectProperty IRI="#trata"/>
+                <Class IRI="#DadoPessoal"/>
+            </ObjectSomeValuesFrom>
+        </ObjectIntersectionOf>
+    </EquivalentClasses>
+    <SubClassOf>
+        <Class IRI="#AcessoAoDado"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#AssinaturaDigital"/>
+        <Class IRI="#Autenticacao"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Auditoria"/>
+        <Class IRI="#SegurancaDaInformacao"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Autenticacao"/>
+        <Class IRI="#SegurancaDaInformacao"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Autenticidade"/>
+        <Class IRI="#ProtecaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#BancoDeDados"/>
+        <Class IRI="#SistemaDeInformacao"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Blockchain"/>
+        <Class IRI="#SistemaDeInformacao"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CertificadoDigital"/>
+        <Class IRI="#Documento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CodigoDeEticaMedica"/>
+        <Class IRI="#DocumentoRegulador"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#CompartilhamentoDeDado"/>
+        <Class IRI="#GestaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ComunicacaoClinica"/>
+        <Class IRI="#AtividadeClinica"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ComunicacaoClinica"/>
+        <ObjectSomeValuesFrom>
+            <ObjectProperty IRI="#documentadaEm"/>
+            <Class IRI="#RegistroEletronicoDaHistoriaClinica"/>
+        </ObjectSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Confidencialidade"/>
+        <Class IRI="#ProtecaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Consentimento"/>
+        <Class IRI="#DocumentoRegulador"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Controlador"/>
+        <Class IRI="#AgenteDeTratamento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Criptografia"/>
+        <Class IRI="#SegurancaDaInformacao"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DadoAnonimizado"/>
+        <Class IRI="#Dado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DadoPessoal"/>
+        <Class IRI="#Dado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DadoPessoalSensivel"/>
+        <Class IRI="#DadoPessoal"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DadoPseudonimizado"/>
+        <Class IRI="#Dado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DadosClinicos"/>
+        <Class IRI="#DadoPessoalSensivel"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DigitalizacaoDeDocumento"/>
+        <Class IRI="#Documento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DocumentoMultimidia"/>
+        <Class IRI="#Documento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#DocumentoRegulador"/>
+        <Class IRI="#Documento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Encarregado"/>
+        <Class IRI="#AgenteDeTratamento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Ethereum"/>
+        <Class IRI="#Blockchain"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#InformacaoClinica"/>
+        <Class IRI="#DadosClinicos"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#LeiGeralDeProtecaoDeDadosPessoais"/>
+        <Class IRI="#DocumentoRegulador"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Operador"/>
+        <Class IRI="#AgenteDeTratamento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Paciente"/>
+        <Class IRI="#PessoaFisica"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Paciente"/>
+        <DataSomeValuesFrom>
+            <DataProperty IRI="#dataNascimento"/>
+            <Datatype abbreviatedIRI="xsd:dateTime"/>
+        </DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Paciente"/>
+        <DataSomeValuesFrom>
+            <DataProperty IRI="#idProntuario"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PesquisaClinica"/>
+        <Class IRI="#AtividadeClinica"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PesquisaEmSaude"/>
+        <Class IRI="#AtividadeClinica"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PesquisaEmSaude"/>
+        <DataSomeValuesFrom>
+            <DataProperty IRI="#numeroProtocolo"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PessoaFisica"/>
+        <Class IRI="#Ator"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PessoaJuridica"/>
+        <Class IRI="#Ator"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PoliticaDePrivacidade"/>
+        <Class IRI="#Documento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PreservacaoEletronica"/>
+        <Class IRI="#ProtecaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#PrivacyByDesign"/>
+        <Class IRI="#ProtecaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <Class IRI="#PessoaFisica"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <DataSomeValuesFrom>
+            <DataProperty IRI="#especialidade"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <DataSomeValuesFrom>
+            <DataProperty IRI="#numeroRegistroProfissional"/>
+            <Datatype abbreviatedIRI="xsd:string"/>
+        </DataSomeValuesFrom>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+        <Class IRI="#RegistroEletronicoDaHistoriaClinica"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RegistroEletronicoDaHistoriaClinica"/>
+        <Class IRI="#DocumentoMultimidia"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#RelacaoMedicoPaciente"/>
+        <Class IRI="#AtividadeClinica"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SegurancaDaInformacao"/>
+        <Class IRI="#ProtecaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SigiloMedico"/>
+        <Class IRI="#SigiloProfissional"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SigiloProfissional"/>
+        <Class IRI="#ProtecaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SistemaDeInformacaoDaAtencaoBasica"/>
+        <Class IRI="#SistemaDeInformacoesEmSaude"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SistemaDeInformacoesEmSaude"/>
+        <Class IRI="#SistemaDeInformacao"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#SmartContract"/>
+        <Class IRI="#ContratoDigital"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TermoDeUso"/>
+        <Class IRI="#Documento"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#Transparencia"/>
+        <Class IRI="#ProtecaoDeDado"/>
+    </SubClassOf>
+    <SubClassOf>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+        <Class IRI="#AtividadeClinica"/>
+    </SubClassOf>
+    <DisjointClasses>
+        <Class IRI="#AcessoAoDado"/>
+        <Class IRI="#DigitalizacaoDeDocumento"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Auditoria"/>
+        <Class IRI="#Autenticacao"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Autenticidade"/>
+        <Class IRI="#CertificadoDigital"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Autenticidade"/>
+        <Class IRI="#Confidencialidade"/>
+        <Class IRI="#PrivacyByDesign"/>
+        <Class IRI="#SegurancaDaInformacao"/>
+        <Class IRI="#SigiloProfissional"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CodigoDeEticaMedica"/>
+        <Class IRI="#Consentimento"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CodigoDeEticaMedica"/>
+        <Class IRI="#LeiGeralDeProtecaoDeDadosPessoais"/>
+        <Class IRI="#PoliticaDePrivacidade"/>
+        <Class IRI="#TermoDeUso"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CompartilhamentoDeDado"/>
+        <Class IRI="#InventarioDeDadoPessoal"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#CompartilhamentoDeDado"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#ComunicacaoClinica"/>
+        <Class IRI="#PesquisaClinica"/>
+        <Class IRI="#PesquisaEmSaude"/>
+        <Class IRI="#RelacaoMedicoPaciente"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Consentimento"/>
+        <Class IRI="#PoliticaDePrivacidade"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Consentimento"/>
+        <Class IRI="#TermoDeUso"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#DadoAnonimizado"/>
+        <Class IRI="#DadoPseudonimizado"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#InventarioDeDadoPessoal"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Operador"/>
+        <Class IRI="#SistemaDeInformacaoDaAtencaoBasica"/>
+    </DisjointClasses>
+    <DisjointClasses>
+        <Class IRI="#Paciente"/>
+        <Class IRI="#ProfissionalDeSaude"/>
+    </DisjointClasses>
+    <ClassAssertion>
+        <Class IRI="#AutoridadeNacionalDeProtecaoDeDados"/>
+        <NamedIndividual IRI="#ANPD"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Consentimento"/>
+        <NamedIndividual IRI="#AutorizacaoUsoDadosPesquisaProjetoAlfa"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#CodigoInternacionalDeDoencasCid"/>
+        <NamedIndividual IRI="#Cid10I10HipertensaoEssencial"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#CodigoInternacionalDeDoencasCid"/>
+        <NamedIndividual IRI="#Cid119B710DiabetesMellitusTipo1"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Consentimento"/>
+        <NamedIndividual IRI="#ConsentimentoJoaoSilvaTratamentoDados20240301"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Documento"/>
+        <NamedIndividual IRI="#ContratoPrestacaoServicosMedicosNumero2024Xyz"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DadoPessoalSensivel"/>
+        <NamedIndividual IRI="#DiagnosticoHipertensaoArterialCid110"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <NamedIndividual IRI="#DrCarlosAlmeida"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <NamedIndividual IRI="#DrJulianaMendesCrmmg67890"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DocumentoMultimidia"/>
+        <NamedIndividual IRI="#EletrocardiogramaMariaSouza20230901"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DadoPessoal"/>
+        <NamedIndividual IRI="#EmailMariaSilva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <NamedIndividual IRI="#EnfRobertaCostaCoreNsp123456"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DocumentoMultimidia"/>
+        <NamedIndividual IRI="#FotoLesaoCutaneaConsultaZ"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DadosClinicos"/>
+        <NamedIndividual IRI="#GlicemiaJejum95MgdlExame456"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SistemaDeInformacao"/>
+        <NamedIndividual IRI="#IdpGovBr"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Auditoria"/>
+        <NamedIndividual IRI="#LogRegistro001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Paciente"/>
+        <NamedIndividual IRI="#MariaSilva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#PoliticaDePrivacidade"/>
+        <NamedIndividual IRI="#PoliticaPrivacidadeClinicaXyzv12023"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DadosClinicos"/>
+        <NamedIndividual IRI="#PressaoArterial120x80MmhgConsulta01"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+        <NamedIndividual IRI="#ProntuarioMariaSilva"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DocumentoMultimidia"/>
+        <NamedIndividual IRI="#RadiografiaToraxJoaoSilva20231015"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+        <NamedIndividual IRI="#RelatorioImpacto2024001"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#DocumentoMultimidia"/>
+        <NamedIndividual IRI="#RessonanciamagneticaCerebralpacienteY"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#SistemaDeInformacoesEmSaude"/>
+        <NamedIndividual IRI="#SisHospitalClinicas"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#Consentimento"/>
+        <NamedIndividual IRI="#TermoConsentimentoCirurgiaPacienteId55520231101"/>
+    </ClassAssertion>
+    <ClassAssertion>
+        <Class IRI="#TermoDeUso"/>
+        <NamedIndividual IRI="#TermoUsoAppSaudeDigitalV21"/>
+    </ClassAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#eResponsavelPor"/>
+        <NamedIndividual IRI="#DrCarlosAlmeida"/>
+        <NamedIndividual IRI="#ProntuarioMariaSilva"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#eTitularDe"/>
+        <NamedIndividual IRI="#MariaSilva"/>
+        <NamedIndividual IRI="#EmailMariaSilva"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#registraInformacao"/>
+        <NamedIndividual IRI="#ProntuarioMariaSilva"/>
+        <NamedIndividual IRI="#DiagnosticoHipertensaoArterialCid110"/>
+    </ObjectPropertyAssertion>
+    <ObjectPropertyAssertion>
+        <ObjectProperty IRI="#registraInformacao"/>
+        <NamedIndividual IRI="#ProntuarioMariaSilva"/>
+        <NamedIndividual IRI="#EmailMariaSilva"/>
+    </ObjectPropertyAssertion>
+    <NegativeObjectPropertyAssertion>
+        <ObjectProperty IRI="#trata"/>
+        <NamedIndividual IRI="#MariaSilva"/>
+        <NamedIndividual IRI="#EmailMariaSilva"/>
+    </NegativeObjectPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#dataCriacao"/>
+        <NamedIndividual IRI="#AnamneseJoaoSilva001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2024-02-01T10:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#dataConsentimento"/>
+        <NamedIndividual IRI="#AutorizacaoUsoDadosPesquisaProjetoAlfa"/>
+        <Literal>2023-05-10</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#dataConsentimento"/>
+        <NamedIndividual IRI="#ConsentimentoJoaoSilvaTratamentoDados20240301"/>
+        <Literal>2024-03-01</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nome"/>
+        <NamedIndividual IRI="#DrCarlosAlmeida"/>
+        <Literal>Carlos Almeida</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#especialidade"/>
+        <NamedIndividual IRI="#DrJulianaMendesCrmmg67890"/>
+        <Literal>Clínica Geral</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nome"/>
+        <NamedIndividual IRI="#DrJulianaMendesCrmmg67890"/>
+        <Literal>Juliana Mendes</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#especialidade"/>
+        <NamedIndividual IRI="#EnfRobertaCostaCoreNsp123456"/>
+        <Literal>Enfermagem</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nome"/>
+        <NamedIndividual IRI="#EnfRobertaCostaCoreNsp123456"/>
+        <Literal>Roberta Costa</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nome"/>
+        <NamedIndividual IRI="#HospitalRegionalAlfa"/>
+        <Literal>Hospital Regional Alfa</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#nome"/>
+        <NamedIndividual IRI="#IdpGovBr"/>
+        <Literal>Provedor de Identidade Gov.br</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#dataAuditoria"/>
+        <NamedIndividual IRI="#LogRegistro001"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#dateTime">2024-02-01T11:00:00</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#genero"/>
+        <NamedIndividual IRI="#MariaSilva"/>
+        <Literal>Feminino</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#idProntuario"/>
+        <NamedIndividual IRI="#MariaSilva"/>
+        <Literal datatypeIRI="http://www.w3.org/2001/XMLSchema#decimal">233445</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#versao"/>
+        <NamedIndividual IRI="#PoliticaPrivacidadeClinicaXyzv12023"/>
+        <Literal>v1_2023</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#numeroProtocolo"/>
+        <NamedIndividual IRI="#RelatorioImpacto2024001"/>
+        <Literal>RIPD-2024-001</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#versao"/>
+        <NamedIndividual IRI="#SisHospitalClinicas"/>
+        <Literal></Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#dataConsentimento"/>
+        <NamedIndividual IRI="#TermoConsentimentoCirurgiaPacienteId55520231101"/>
+        <Literal>2023-11-01</Literal>
+    </DataPropertyAssertion>
+    <DataPropertyAssertion>
+        <DataProperty IRI="#versao"/>
+        <NamedIndividual IRI="#TermoUsoAppSaudeDigitalV21"/>
+        <Literal>v2.1</Literal>
+    </DataPropertyAssertion>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#armazena"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#assegura"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#asseguraGuardaDe"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#autoriza"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#eTitularDe"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#exigeConsentimento"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#monitoraTratamentoDe"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#trata"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#valida"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <SubObjectPropertyOf>
+        <ObjectProperty IRI="#verifica"/>
+        <ObjectProperty abbreviatedIRI="owl:topObjectProperty"/>
+    </SubObjectPropertyOf>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#armazena"/>
+        <ObjectProperty IRI="#armazenadoEm"/>
+    </InverseObjectProperties>
+    <InverseObjectProperties>
+        <ObjectProperty IRI="#eAtribuidoA"/>
+        <ObjectProperty IRI="#eProprietarioDe"/>
+    </InverseObjectProperties>
+    <FunctionalObjectProperty>
+        <ObjectProperty IRI="#eTitularDe"/>
+    </FunctionalObjectProperty>
+    <SymmetricObjectProperty>
+        <ObjectProperty IRI="#disponibilizaInformacao"/>
+    </SymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#armazena"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#armazenadoEm"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#assegura"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#autentica"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#autoriza"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#documentadaEm"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#eAtribuidoA"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#eProtegidoPor"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#eResponsabilidadeDe"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#eResponsavelPor"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#elaboraRelatorioDe"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#estabeleceRegrasPara"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#exigeConsentimento"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#fiscaliza"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#fornece"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#garante"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#mantemSigiloDe"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#monitoraTratamentoDe"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#permite"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#registraDadosEm"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#registraInformacao"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#reguladaPor"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#sujeItaA"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#trata"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#valida"/>
+    </AsymmetricObjectProperty>
+    <AsymmetricObjectProperty>
+        <ObjectProperty IRI="#verifica"/>
+    </AsymmetricObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#armazena"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#armazenadoEm"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#autentica"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#autoriza"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#documentadaEm"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#eAtribuidoA"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#eProtegidoPor"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#eResponsabilidadeDe"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#elaboraRelatorioDe"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#estabeleceRegrasPara"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#exigeConsentimento"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#fiscaliza"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#fornece"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#garante"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#mantemSigiloDe"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#monitoraTratamentoDe"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#permite"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#registraDadosEm"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#registraInformacao"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#reguladaPor"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#sujeItaA"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#trata"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#valida"/>
+    </IrreflexiveObjectProperty>
+    <IrreflexiveObjectProperty>
+        <ObjectProperty IRI="#verifica"/>
+    </IrreflexiveObjectProperty>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#armazena"/>
+        <Class IRI="#Blockchain"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#armazenadoEm"/>
+        <Class IRI="#Documento"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#assegura"/>
+        <Class IRI="#Autenticacao"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#assegura"/>
+        <Class IRI="#CertificadoDigital"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#asseguraGuardaDe"/>
+        <Class IRI="#ResponsabilidadeDeGuardaDoProntuario"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#autentica"/>
+        <Class IRI="#AssinaturaDigital"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#autoriza"/>
+        <Class IRI="#Paciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#disponibilizaInformacao"/>
+        <Class IRI="#SistemaDeInformacao"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#documentaInformacaoDe"/>
+        <Class IRI="#ProfissionalDeSaude"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#documentadaEm"/>
+        <Class IRI="#ComunicacaoClinica"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#eAtribuidoA"/>
+        <Class IRI="#DadoPessoal"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#eProprietarioDe"/>
+        <Class IRI="#Paciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#eProtegidoPor"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#eResponsabilidadeDe"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#eResponsavelPor"/>
+        <Class IRI="#ProfissionalDeSaude"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#eTitularDe"/>
+        <Class IRI="#Paciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#elaboraRelatorioDe"/>
+        <Class IRI="#Encarregado"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#estabeleceRegrasPara"/>
+        <Class IRI="#LeiGeralDeProtecaoDeDadosPessoais"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#executadoEm"/>
+        <Class IRI="#SmartContract"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#exigeConsentimento"/>
+        <Class IRI="#CompartilhamentoDeDado"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#fiscaliza"/>
+        <Class IRI="#AutoridadeNacionalDeProtecaoDeDados"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#fornece"/>
+        <Class IRI="#Paciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#garante"/>
+        <Class IRI="#CertificadoDigital"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#mantemSigiloDe"/>
+        <Class IRI="#SigiloProfissional"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#monitoraTratamentoDe"/>
+        <Class IRI="#Encarregado"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#permite"/>
+        <Class IRI="#Consentimento"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#permitir"/>
+        <Class IRI="#Consentimento"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#registraDadosEm"/>
+        <Class IRI="#AtencaoPrimariaASaude"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#registraInformacao"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#reguladaPor"/>
+        <Class IRI="#RelacaoMedicoPaciente"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#sujeItaA"/>
+        <Class IRI="#ComunicacaoClinica"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#supervisionaTratamentoDe"/>
+        <Class IRI="#Encarregado"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#trata"/>
+        <Class IRI="#Operador"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#valida"/>
+        <Class IRI="#AssinaturaDigital"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyDomain>
+        <ObjectProperty IRI="#verifica"/>
+        <Class IRI="#Auditoria"/>
+    </ObjectPropertyDomain>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#armazena"/>
+        <Class IRI="#Dado"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#armazena"/>
+        <Class IRI="#SmartContract"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#armazenadoEm"/>
+        <Class IRI="#BancoDeDados"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#assegura"/>
+        <Class IRI="#Autenticidade"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#asseguraGuardaDe"/>
+        <Class IRI="#Documento"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#autentica"/>
+        <Class IRI="#DocumentoMultimidia"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#autoriza"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#disponibilizaInformacao"/>
+        <Class IRI="#InformacaoClinica"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#documentaInformacaoDe"/>
+        <Class IRI="#InformacaoClinica"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#documentadaEm"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#eAtribuidoA"/>
+        <Class IRI="#Ator"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#eProprietarioDe"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#eProtegidoPor"/>
+        <Class IRI="#SigiloProfissional"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#eResponsabilidadeDe"/>
+        <Class IRI="#ProfissionalDeSaude"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#eResponsavelPor"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#eTitularDe"/>
+        <Class IRI="#DadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#elaboraRelatorioDe"/>
+        <Class IRI="#RelatorioDeImpactoAProtecaoDeDados"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#estabeleceRegrasPara"/>
+        <Class IRI="#CompartilhamentoDeDado"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#executadoEm"/>
+        <Class IRI="#Blockchain"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#exigeConsentimento"/>
+        <Class IRI="#PessoaFisica"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#fiscaliza"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#fornece"/>
+        <Class IRI="#Consentimento"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#garante"/>
+        <Class IRI="#Autenticidade"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#mantemSigiloDe"/>
+        <Class IRI="#DadoPessoalSensivel"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#monitoraTratamentoDe"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#permite"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#permitir"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#registraDadosEm"/>
+        <Class IRI="#SistemaDeInformacaoDaAtencaoBasica"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#registraInformacao"/>
+        <Class IRI="#InformacaoClinica"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#reguladaPor"/>
+        <Class IRI="#CodigoDeEticaMedica"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#sujeItaA"/>
+        <Class IRI="#SigiloProfissional"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#supervisionaTratamentoDe"/>
+        <Class IRI="#TratamentoDeDadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#trata"/>
+        <Class IRI="#DadoPessoal"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#valida"/>
+        <Class IRI="#Documento"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#verifica"/>
+        <Class IRI="#Integridade"/>
+    </ObjectPropertyRange>
+    <ObjectPropertyRange>
+        <ObjectProperty IRI="#verifica"/>
+        <Class IRI="#SegurancaDaInformacao"/>
+    </ObjectPropertyRange>
+    <DisjointObjectProperties>
+        <ObjectProperty IRI="#fiscaliza"/>
+        <ObjectProperty IRI="#trata"/>
+    </DisjointObjectProperties>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataAtualizacao"/>
+        <Class IRI="#InventarioDeDadoPessoal"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataAuditoria"/>
+        <Class IRI="#Auditoria"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataConsentimento"/>
+        <Class IRI="#Consentimento"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataCriacao"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataFornecimento"/>
+        <Class IRI="#Consentimento"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataImplantacao"/>
+        <Class IRI="#SistemaDeInformacoesEmSaude"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataNascimento"/>
+        <Class IRI="#PessoaFisica"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#dataValidade"/>
+        <Class IRI="#CertificadoDigital"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#especialidade"/>
+        <Class IRI="#ProfissionalDeSaude"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#formatoDoArquivo"/>
+        <Class IRI="#DocumentoMultimidia"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#formatoDoArquivo"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#genero"/>
+        <Class IRI="#PessoaFisica"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#idProntuario"/>
+        <Class IRI="#Paciente"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#nome"/>
+        <Class IRI="#PessoaFisica"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#numeroProtocolo"/>
+        <Class IRI="#PesquisaEmSaude"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#numeroRegistroProfissional"/>
+        <Class IRI="#ProfissionalDeSaude"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#possuiAssinaturaDigital"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#resolucao"/>
+        <Class IRI="#DocumentoMultimidia"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#tamanhoArquivo"/>
+        <Class IRI="#DocumentoMultimidia"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#tamanhoArquivo"/>
+        <Class IRI="#ProntuarioEletronicoDoPaciente"/>
+    </DataPropertyDomain>
+    <DataPropertyDomain>
+        <DataProperty IRI="#versao"/>
+        <Class IRI="#SistemaDeInformacoesEmSaude"/>
+    </DataPropertyDomain>
+    <DataPropertyRange>
+        <DataProperty IRI="#dataAtualizacao"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dataAuditoria"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dataCriacao"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dataFornecimento"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dataImplantacao"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dataNascimento"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#dataValidade"/>
+        <Datatype abbreviatedIRI="xsd:dateTime"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#especialidade"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#formatoDoArquivo"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#genero"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#nome"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#numeroProtocolo"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#numeroRegistroProfissional"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#possuiAssinaturaDigital"/>
+        <Datatype abbreviatedIRI="xsd:boolean"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#resolucao"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#tamanhoArquivo"/>
+        <Datatype abbreviatedIRI="xsd:integer"/>
+    </DataPropertyRange>
+    <DataPropertyRange>
+        <DataProperty IRI="#versao"/>
+        <Datatype abbreviatedIRI="xsd:string"/>
+    </DataPropertyRange>
+    <HasKey>
+        <Class IRI="#Consentimento"/>
+        <DataProperty IRI="#dataConsentimento"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#Paciente"/>
+        <DataProperty IRI="#idProntuario"/>
+    </HasKey>
+    <HasKey>
+        <Class IRI="#ProfissionalDeSaude"/>
+        <DataProperty IRI="#numeroRegistroProfissional"/>
+    </HasKey>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AcessoAoDado</IRI>
+        <Literal xml:lang="pt-br">Determina que documentos de valor histórico ou probatório, incluindo prontuários médicos, devem ser preservados e protegidos, regulando seu acesso e gestão.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#AcessoAoDado</IRI>
+        <Literal>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AcessoAoDado</IRI>
+        <Literal xml:lang="pt-br">acesso ao dado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AgenteDeTratamento</IRI>
+        <Literal>&quot;Os agentes de tratamento são o controlador (pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais) e o operador (pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador e de acordo com suas instruções).&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#AgenteDeTratamento</IRI>
+        <Literal>https://www.gov.br/mdr/pt-br/acesso-a-informacao/perguntas-frequentes/perguntas-e-respostas-frequentes-sobre-lgpd/quem-sao-os-agentes-de</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AgenteDeTratamento</IRI>
+        <Literal xml:lang="pt-br">agente de tratamento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AnamneseJoaoSilva001</IRI>
+        <Literal xml:lang="pt-br">Registro de entrevista clínica inicial do paciente João Silva, contendo histórico de saúde queixas principais.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AnamneseJoaoSilva001</IRI>
+        <Literal xml:lang="pt-br">Anamnese</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AnamneseJoaoSilva001</IRI>
+        <Literal xml:lang="en">Anamnesis</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AssinaturaDigital</IRI>
+        <Literal>&quot;Define o prontuário do paciente como documento único, sigiloso e essencial para a comunicação entre profissionais de saúde, estabelecendo normas para sua preservação.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#AssinaturaDigital</IRI>
+        <Literal>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AssinaturaDigital</IRI>
+        <Literal xml:lang="pt-br">assinatura digital</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AtencaoPrimariaASaude</IRI>
+        <Literal>&quot;A APS é uma coluna de sustentação do sistema de saúde. Por ser um plano de organização, faz alusão a uma forma singular de adequar, redefinir e refazer os diferentes recursos do sistema para sanar as falhas, necessidades e representações da comunidade (MENDES, 2002).&quot; (p. 24)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#AtencaoPrimariaASaude</IRI>
+        <Literal>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AtencaoPrimariaASaude</IRI>
+        <Literal xml:lang="pt-br">atenção primaria a saude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AtividadeClinica</IRI>
+        <Literal>&quot;As atividades de consultas e tratamento médico prestado a pacientes&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#AtividadeClinica</IRI>
+        <Literal>https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/chamadas/4_-_atividade_mdica_ambulatorial_com_recursos_para_realizao_de_procedimentos_cirrgicos_1470428328.pdf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AtividadeClinica</IRI>
+        <Literal xml:lang="pt-br">atividade clinica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Ator</IRI>
+        <Literal xml:lang="pt-br">ator</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Auditoria</IRI>
+        <Literal xml:lang="pt-br">processo de assegurar que a atividade de um usuário possa ser devidamente registrada e revista para detectar eventos suspeitos.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Auditoria</IRI>
+        <Literal>https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Auditoria</IRI>
+        <Literal xml:lang="pt-br">auditoria</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Autenticacao</IRI>
+        <Literal xml:lang="pt-br">processo pelo qual a identidade de uma pessoa possa ser verificada.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Autenticacao</IRI>
+        <Literal xml:lang="pt-br">https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Autenticacao</IRI>
+        <Literal xml:lang="pt-br">autenticacao</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Autenticidade</IRI>
+        <Literal>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Autenticidade</IRI>
+        <Literal xml:lang="pt-br">autenticidade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AutonomiaMedica</IRI>
+        <Literal>&quot;O médico exercerá sua profissão com autonomia, não sendo obrigado a prestar serviços que contrariem os ditames de sua consciência ou a quem não deseje, excetuadas as situações de ausência de outro médico, em caso de urgência ou emergência, ou quando sua recusa possa trazer danos à saúde do paciente.&quot; p. 461</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#AutonomiaMedica</IRI>
+        <Literal>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AutonomiaMedica</IRI>
+        <Literal xml:lang="pt-br">autonomia medica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#AutoridadeNacionalDeProtecaoDeDados</IRI>
+        <Literal>&quot;Tem a missão de regular o setor de tratamento de dados pessoais. Está autorizada, portanto, a agir em proteção aos princípios e fundamentos da LGPD.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#AutoridadeNacionalDeProtecaoDeDados</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#AutoridadeNacionalDeProtecaoDeDados</IRI>
+        <Literal xml:lang="pt-br">autoridade nacional de proteção de dados</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#BancoDeDados</IRI>
+        <Literal xml:lang="pt-br">conjunto de arquivos relacionados entre si com registros sobre pessoas, lugares ou coisas</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#BancoDeDados</IRI>
+        <Literal>https://www.monografias.ufop.br/bitstream/35400000/1985/1/MONOGRAFIA_SistemaWebGerenciamento.pdf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#BancoDeDados</IRI>
+        <Literal xml:lang="pt-br">banco de dados</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Blockchain</IRI>
+        <Literal xml:lang="pt-br">&quot;a Blockchain propicia um sistema inviolável para se registrar as ações na SC e que
+possibilita sincronizar as ações estabelecidas e desenvolvidas dentro de um SC como compra, venda,
+confirmação de entrega, conversão de moedas, reajustes, emissão de documentos digitais, registro
+contábil em um livro caixa digital, compartilhamento de informação com os participantes da rede e
+pagamentos de impostos e direitos, todos em tempo real, sem a possibilidade de erros de cálculos, sem
+o risco de atraso de pagamento ou não cumprimento de algum termo contratual estabelecido dentro do
+SC (Swan, 2015)&quot; p. 6</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Blockchain</IRI>
+        <Literal>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Blockchain</IRI>
+        <Literal xml:lang="pt-br">blockchain</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CertificadoDigital</IRI>
+        <Literal xml:lang="pt-br">O certificado digital, de forma simples, pode ser entendido como um arquivo de computador que identifica uma pessoa física ou jurídica no mundo digital; sua emissão é de responsabilidade da ICP-Brasil.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#CertificadoDigital</IRI>
+        <Literal>https://www.scielo.br/j/rbem/a/JgjRCsnkb9qwjdg7JJZxVyq/?lang=pt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CertificadoDigital</IRI>
+        <Literal xml:lang="pt-br">certificado digital</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CodigoDeEticaMedica</IRI>
+        <Literal xml:lang="pt-br">O médico exercerá sua profissão com autonomia, não sendo obrigado a prestar serviços que contrariem os ditames de sua consciência ou a quem não deseje, excetuadas as situações de ausência de outro médico, em caso de urgência ou emergência, ou quando sua recusa possa trazer danos à saúde do paciente.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#CodigoDeEticaMedica</IRI>
+        <Literal>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CodigoDeEticaMedica</IRI>
+        <Literal xml:lang="pt-br">codigo de etica medica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#CodigoInternacionalDeDoencasCid</IRI>
+        <Literal>https://aberto.univem.edu.br/bitstream/handle/11077/990/TCC.pdf?sequence=1&amp;isAllowed=y</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#CompartilhamentoDeDado</IRI>
+        <Literal>“comunicação, disseminação, transferência internacional, interconexão de dados pessoais ou uso compartilhado de bases de dados…”</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#CompartilhamentoDeDado</IRI>
+        <Literal>https://www.gov.br/capes/en/access-to-information/privacy-and-personal-data-protection/glossary?utm_source</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#CompartilhamentoDeDado</IRI>
+        <Literal xml:lang="pt-br">compartilhamento de dado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ComunicacaoClinica</IRI>
+        <Literal xml:lang="pt-br">ser compreendido por outros profissionais para que seja possível dar continuidade ao tratamento de um paciente e sua legibilidade é exigida no código de ética da profissão</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#ComunicacaoClinica</IRI>
+        <Literal>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ComunicacaoClinica</IRI>
+        <Literal xml:lang="pt-br">comunicacao clinica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ComunicacaoMultiprofissional</IRI>
+        <Literal>&quot;comunicação entre os membros da equipe de saúde a partir do que está sendo registrado&quot; p. 9488.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#ComunicacaoMultiprofissional</IRI>
+        <Literal>https://periodicos.ufpe.br/revistas/index.php/revistaenfermagem/article/view/10891/12147</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ComunicacaoMultiprofissional</IRI>
+        <Literal xml:lang="pt-br">comunicação multiprofissional</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Confidencialidade</IRI>
+        <Literal xml:lang="pt-br">necessidade de proteger informações sensíveis de forma a não serem vistas indiscriminadamente.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Confidencialidade</IRI>
+        <Literal>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Confidencialidade</IRI>
+        <Literal xml:lang="pt-br">confidencialidade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Consentimento</IRI>
+        <Literal xml:lang="pt-br">O consentimento do titular é a permissão dada por meio de uma declaração para que a empresa possa coletar e utilizar dados específicos para uma finalidade previamente determinada e esclarecida.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Consentimento</IRI>
+        <Literal>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Consentimento</IRI>
+        <Literal xml:lang="pt-br">consentimento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ContratoDigital</IRI>
+        <Literal>&quot;O contrato feito em ambiente digital é um acordo de vontade entre duas ou mais partes que formalizam o negócio jurídico por meio de um documento em formato eletrônico.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#ContratoDigital</IRI>
+        <Literal>https://www.totvs.com/blog/gestao-para-assinatura-de-documentos/contrato-digital/</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ContratoDigital</IRI>
+        <Literal xml:lang="pt-br">contrato digital</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Controlador</IRI>
+        <Literal xml:lang="pt-br">Pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais (inciso VI do art. 5º da LGPD).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Controlador</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Controlador</IRI>
+        <Literal xml:lang="pt-br">controlador</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Dado</IRI>
+        <Literal>“informação relacionada a pessoa natural identificada ou identificável.”</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Dado</IRI>
+        <Literal>https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Dado</IRI>
+        <Literal xml:lang="pt-br">dado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DadoAnonimizado</IRI>
+        <Literal>&quot;Dado anonimizado é qualquer dado pessoal que, submetido a meios técnicos razoáveis, passe a não mais identificar ou a proporcionar a identificação de uma pessoa natural, direta ou indiretamente, de maneira definitiva e irreversível.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DadoAnonimizado</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DadoAnonimizado</IRI>
+        <Literal xml:lang="pt-br">dado anonimizado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DadoPessoal</IRI>
+        <Literal>&quot;A LGPD adota um conceito aberto de dado pessoal, definido como a informação relacionada a uma pessoa natural identificada ou identificável.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DadoPessoal</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DadoPessoal</IRI>
+        <Literal xml:lang="pt-br">dado pessoal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DadoPessoalSensivel</IRI>
+        <Literal>&quot;Dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural. (Art. 5º, inciso II).&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DadoPessoalSensivel</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DadoPessoalSensivel</IRI>
+        <Literal xml:lang="pt-br">dado sensivel</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DadoPseudonimizado</IRI>
+        <Literal>&quot;Dados pseudonimizados são aqueles dados que, submetidos a tratamento, não oferecem a possibilidade de associação, direta ou indireta, a um indivíduo, senão pelo uso de informação adicional mantida separadamente pelo controlador em ambiente seguro.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DadoPseudonimizado</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DadoPseudonimizado</IRI>
+        <Literal xml:lang="pt-br">dado pseudonimizado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Dado_anonimizado</IRI>
+        <Literal xml:lang="pt-br">Dado anonimizado é qualquer dado pessoal que, submetido a meios técnicos razoáveis, passe a não mais identificar ou a proporcionar a identificação de uma pessoa natural, direta ou indiretamente, de maneira definitiva e irreversível.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Dado_anonimizado</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Dado_anonimizado</IRI>
+        <Literal xml:lang="pt-br">dado anonimizado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Dado_pessoal</IRI>
+        <Literal xml:lang="pt-br">A LGPD adota um conceito aberto de dado pessoal, definido como a informação relacionada a uma pessoa natural identificada ou identificável.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Dado_pessoal</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Dado_pessoal</IRI>
+        <Literal xml:lang="pt-br">dado pessoal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Dado_pseudonimizado</IRI>
+        <Literal xml:lang="pt-br">Dado anonimizado é qualquer dado pessoal que, submetido a meios técnicos razoáveis, passe a não mais identificar ou a proporcionar a identificação de uma pessoa natural, direta ou indiretamente, de maneira definitiva e irreversível.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Dado_pseudonimizado</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Dado_pseudonimizado</IRI>
+        <Literal xml:lang="pt-br">dado pseudonimizado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Dado_sensivel</IRI>
+        <Literal xml:lang="pt-br">Dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural. (Art. 5º, inciso II).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Dado_sensivel</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Dado_sensivel</IRI>
+        <Literal xml:lang="pt-br">dado sensivel</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DadosClinicos</IRI>
+        <Literal>&quot;A expressão dados clínicos se refere às informações sobre o paciente, utilizadas para fins de assistência, questões administrativas hospitalares, pesquisa relacionada à saúde e à doença do paciente. Os dados clínicos podem ser armazenados de forma estruturada: valores laboratoriais, sinais vitais, entre outros. Também podem ser armazenados na forma de dados não estruturados: texto livre, narrativas da consulta médica, relatórios e demais atendimentos (Mosley, 2009).&quot; p. 3</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DadosClinicos</IRI>
+        <Literal>https://www.scielo.br/j/eb/a/KFFjTLpjh395yckc963KCFv/?lang=pt</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DadosClinicos</IRI>
+        <Literal xml:lang="pt-br">dado clinico</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DigitalizacaoDeDocumento</IRI>
+        <Literal xml:lang="pt-br">&quot;A digitalização de documentos é o processo de conversão de arquivos físicos (papel) para formatos eletrônicos (PDF, JPEG, TIFF) usando scanners, softwares ou câmeras.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DigitalizacaoDeDocumento</IRI>
+        <Literal>https://www.gov.br/agu/pt-br/assuntos-1/Publicacoes/cartilhas/manualdedigitalizacao.pdf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DigitalizacaoDeDocumento</IRI>
+        <Literal xml:lang="pt-br">digitalizacao de documento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Documento</IRI>
+        <Literal>“Unidade de registro de informações, qualquer que seja o suporte ou formato. 
+”</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Documento</IRI>
+        <Literal>https://acervonet.com.br/blog/o-que-e-documento-tudo-o-que-voce-precisa-saber/</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Documento</IRI>
+        <Literal xml:lang="pt-br">documento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DocumentoMultimidia</IRI>
+        <Literal>&quot;é um documento multimídia, haja vista que em sua estrutura podem ser encontrados textos verbais e não verbais (sons- batidas do coração, imagens e símbolos).&quot; p 44</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DocumentoMultimidia</IRI>
+        <Literal>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DocumentoMultimidia</IRI>
+        <Literal xml:lang="pt-br">documento multimidia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DocumentoRegulador</IRI>
+        <Literal>é um documento que estabelece regras, diretrizes ou características para atividades ou seus resultados. É um termo genérico que engloba documentos como normas, especificações técnicas, códigos de prática e regulamentos</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#DocumentoRegulador</IRI>
+        <Literal>https://pt.wikipedia.org/wiki/Documento_normativo#:~:text=Documento%20normativo%20%C3%A9%20um%20documento,para%20atividades%20ou%20seus%20resultados.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DocumentoRegulador</IRI>
+        <Literal xml:lang="pt-br">documento regulador</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Documento_multimidia</IRI>
+        <Literal xml:lang="pt-br">o PEP é um documento multimídia, haja vista que em sua estrutura podem ser encontrados textos verbais e não verbais (sons- batidas do coração, imagens e símbolos).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Documento_multimidia</IRI>
+        <Literal>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Documento_multimidia</IRI>
+        <Literal xml:lang="pt-br">documento multimidia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Documento_regulador</IRI>
+        <Literal xml:lang="pt-br">documento regulador</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#DrCarlosAlmeida</IRI>
+        <Literal xml:lang="pt-br">Profissional de saúde (médico) responsável pelo acompanhamento clínico e pela integridade dos registros no PEP.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#DrCarlosAlmeida</IRI>
+        <Literal xml:lang="pt-br">Dr. Carlos Almeida</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EletrocardiogramaMariaSouza20230901</IRI>
+        <Literal xml:lang="en">eletrocardiograma20230901</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#EmailMariaSilva</IRI>
+        <Literal xml:lang="pt-br">Instância representando o endereço de correio eletrônico da paciente Maria Silva para fins de comunicação e autenticação.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EmailMariaSilva</IRI>
+        <Literal xml:lang="pt-br">E-mail</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EmailMariaSilva</IRI>
+        <Literal xml:lang="en">Email</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Encarregado</IRI>
+        <Literal xml:lang="pt-br">Corresponde a uma pessoa inequivocamente investida nessa função (que, na legislação europeia, corresponde ao Data Protection Officer – DPO). Sua incumbência é de fazer a intermediação entre o titular e os agentes de tratamento, assim como entre estes agentes e a ANPD (inciso VII do art. 5º da LGPD).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Encarregado</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Encarregado</IRI>
+        <Literal xml:lang="pt-br">encarregado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Ethereum</IRI>
+        <Literal xml:lang="pt-br">&quot; é como um computador mundial que se aproxima de
+uma máquina virtual, denominada como Ethereum Virtual Machine (EVM), com uma linguagem de
+computação completa, também conhecida como linguagem de Turing, capaz de resolver diversos
+problemas usando linguagem computacional de script universal conhecida como solidity&quot; p. 9</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Ethereum</IRI>
+        <Literal>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Ethereum</IRI>
+        <Literal xml:lang="pt-br">ethereum</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#EticaMedica</IRI>
+        <Literal>&quot;o termômetro que regula o relacionamento humano, conferindo a ele condições satisfatórias para o desenvolvimento da potencialidade de cada um, buscando o conceito de ‘viver bem’.&quot; p. 458</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#EticaMedica</IRI>
+        <Literal>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EticaMedica</IRI>
+        <Literal xml:lang="pt-br">etica médica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#EvidenciasEmSaude</IRI>
+        <Literal>&quot;informações clínicas da comunidade assistida, gerando evidências que poderão ser relacionadas e comparadas às fontes de evidências bibliográficas&quot; p. 96-97</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#EvidenciasEmSaude</IRI>
+        <Literal>https://www.revistas.usp.br/incid/article/view/42353</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#EvidenciasEmSaude</IRI>
+        <Literal xml:lang="pt-br">evidências em saúde</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#GestaoDaInformacao</IRI>
+        <Literal>&quot;A gestão da informação é um conjunto de estratégias que visa identificar as necessidades informacionais, mapear os fluxos formais de informação nos diferentes ambientes da organização, assim como sua coleta, filtragem, análise, organização, armazenagem e disseminação, objetivando apoiar o desenvolvimento das atividades cotidianas e a tomada de decisão no ambiente corporativo.&quot; (Valentim, 2004).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#GestaoDaInformacao</IRI>
+        <Literal>https://revista.uepb.edu.br/racin/article/view/4021/2975</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GestaoDaInformacao</IRI>
+        <Literal xml:lang="pt-br">gestão da informação</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#GestaoDeDado</IRI>
+        <Literal xml:lang="pt-br">A gestão de dados é responsável por melhorar o processo de trabalho em saúde, por meio de um sistema que seja capaz de administrar os recursos internos e externos de uma instituição para produzir informações para a prática profissional, com a coleta, o processamento, a análise, a interpretação, a relação e a transmissão dos dados sobre uma instituição para entender as necessidades informacionais e disponibilizá-las para a solução de problemas de uma entidade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#GestaoDeDado</IRI>
+        <Literal>https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#GestaoDeDado</IRI>
+        <Literal xml:lang="pt-br">gestao de dados</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#HospitalRegionalAlfa</IRI>
+        <Literal xml:lang="pt-br">Instituição de saúde regional que compartilha dados clínicos para garantir a continuidade da assistência.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#HospitalRegionalAlfa</IRI>
+        <Literal xml:lang="pt-br">Hospital Regional Alfa</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#HospitalRegionalAlfa</IRI>
+        <Literal xml:lang="en">Hospital Regional Alpha</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#IdpGovBr</IRI>
+        <Literal xml:lang="pt-br">Serviço de autenticação centralizado do governo brasileiro utilizado para verificação de identidade digital.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#IdpGovBr</IRI>
+        <Literal xml:lang="en">Gov.br Identity Provider</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#IdpGovBr</IRI>
+        <Literal xml:lang="pt-br">Provedor de Identidade Gov.br</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#InformacaoClinica</IRI>
+        <Literal xml:lang="pt-br">Os registros efetuados no prontuário [...] voltam-se ao intercâmbio de informações e dados que tentam explicar, compreender e representar os estados de saúde do paciente.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#InformacaoClinica</IRI>
+        <Literal>https://www.revistas.usp.br/incid/article/view/42353</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#InformacaoClinica</IRI>
+        <Literal xml:lang="pt-br">informacao clinica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Integridade</IRI>
+        <Literal>&quot;mecanismos de geração de alertas e integra ferramentas que permitem a comunicação, de forma legível, entre diferentes profissionais, [...] garantindo a integridade das informações&quot; .p4</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Integridade</IRI>
+        <Literal>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Integridade</IRI>
+        <Literal xml:lang="pt-br">integridade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Interoperabilidade</IRI>
+        <Literal>&quot;A interoperabilidade é entendida como o processo que possibilita a comunicação entre hardware e software de modo que seja efetivada a troca de dados e informações (Miranda e Bentes Pinto, 2015, p. 2)&quot; p. 147</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Interoperabilidade</IRI>
+        <Literal>https://revista.uepb.edu.br/racin/article/view/4021/2975</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Interoperabilidade</IRI>
+        <Literal xml:lang="pt-br">interoperabilidade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#InventarioDeDadoPessoal</IRI>
+        <Literal xml:lang="pt-br">O IDP atende à determinação da Lei nº 13.709/2018 no que se refere à manutenção de registro do levantamento do tratamento de dados pessoais realizado pela instituição. Consiste no registro das operações de tratamento dos dados pessoais realizadas pela instituição (art. 37 da LGPD).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#InventarioDeDadoPessoal</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#InventarioDeDadoPessoal</IRI>
+        <Literal xml:lang="pt-br">inventario de dado pessoal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#LeiGeralDeProtecaoDeDadosPessoais</IRI>
+        <Literal xml:lang="pt-br">A Lei Geral de Proteção de Dados Pessoais- LGPD (Lei nº 13.709, de 14 de agosto de 2018), entrou em vigor em 18 de setembro de 2020. Visa proteger os direitos fundamentais de liberdade e de privacidade e a livre formação da personalidade de cada indivíduo.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#LeiGeralDeProtecaoDeDadosPessoais</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#LeiGeralDeProtecaoDeDadosPessoais</IRI>
+        <Literal xml:lang="pt-br">lei geral de protecao de dados pessoais</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#LogRegistro001</IRI>
+        <Literal xml:lang="pt-br">Registro de auditoria que documenta uma operação de acesso ou modificação em dados pessoais.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#LogRegistro001</IRI>
+        <Literal xml:lang="pt-br">Log de Registro</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#MariaSilva</IRI>
+        <Literal xml:lang="pt-br">Instância da classe Paciente representando uma pessoa física titular de dados pessoais em um contexto de saúde.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MariaSilva</IRI>
+        <Literal xml:lang="en">Maria Silva</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#MariaSilva</IRI>
+        <Literal xml:lang="pt-br">Maria Silva</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Operador</IRI>
+        <Literal xml:lang="pt-br">Pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador (inciso VII do art. 5º da LGPD).</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Operador</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Operador</IRI>
+        <Literal xml:lang="pt-br">operador</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Paciente</IRI>
+        <Literal>&quot;pessoa que está doente&quot; p. 13</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Paciente</IRI>
+        <Literal>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Paciente</IRI>
+        <Literal xml:lang="pt-br">paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#PesquisaClinica</IRI>
+        <Literal>https://www.gov.br/iec/pt-br/assuntos/pesquisa/nucleo-de-pesquisas-clinicas/o-que-sao-pesquisas-clinicas?utm_source</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PesquisaClinica</IRI>
+        <Literal xml:lang="pt-br">pesquisa clinica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PesquisaEmSaude</IRI>
+        <Literal xml:lang="pt-br">pesquisa envolvendo seres humanos, exigindo consentimento informado e proteção dos dados pessoais dos participantes, inclusive em estudos envolvendo registros médicos</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#PesquisaEmSaude</IRI>
+        <Literal>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PesquisaEmSaude</IRI>
+        <Literal xml:lang="pt-br">pesquisa em saude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PessoaFisica</IRI>
+        <Literal>“pessoa natural a quem se referem os dados pessoais que são objeto de tratamento.”</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#PessoaFisica</IRI>
+        <Literal>https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PessoaFisica</IRI>
+        <Literal xml:lang="pt-br">pessoa fisica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PessoaJuridica</IRI>
+        <Literal>&quot;pessoa jurídica designa uma entidade que pode ser detentora de direitos e obrigações e à qual se atribui personalidade jurídica. No direito brasileiro, sua regulamentação encontra grande parte do fundamento legal no Código Civil desse país, entre outros documentos normativos.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#PessoaJuridica</IRI>
+        <Literal>https://pt.wikipedia.org/wiki/Pessoa_jur%C3%ADdica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PessoaJuridica</IRI>
+        <Literal xml:lang="pt-br">pessoa juridica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PoliticaDePrivacidade</IRI>
+        <Literal xml:lang="pt-br">Política de Privacidade é um documento informativo pelo qual o prestador de serviço transparece ao usuário a forma como o serviço realiza o tratamento dos dados pessoais e como fornece privacidade ao usuário.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#PoliticaDePrivacidade</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PoliticaDePrivacidade</IRI>
+        <Literal xml:lang="pt-br">politica de privacidade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PreservacaoEletronica</IRI>
+        <Literal xml:lang="pt-br">&quot;Orienta sobre boas práticas para a digitalização de prontuários médicos e sua preservação em formato eletrônico, garantindo segurança e autenticidade.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#PreservacaoEletronica</IRI>
+        <Literal>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PreservacaoEletronica</IRI>
+        <Literal xml:lang="pt-br">preservacao eletronica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#PrivacyByDesign</IRI>
+        <Literal xml:lang="pt-br">Privacy by design (privacidade desde a concepção) diz respeito ao emprego de meios para se preservar a privacidade durante todo o ciclo de vida dos dados pessoais. No caso, a privacidade é base para a arquitetura dos sistemas e processos desenvolvidos, de modo a possibilitar, pelo formato disponibilizado e pelo serviço prestado, condições que permitam ao titular de dados pessoais preservar a sua privacidade e o formato em que ocorre o tratamento dos seus dados.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#PrivacyByDesign</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#PrivacyByDesign</IRI>
+        <Literal xml:lang="pt-br">privacy by design</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ProfissionalDeSaude</IRI>
+        <Literal xml:lang="pt-br">profissional de saude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ProfissionalDeSaude</IRI>
+        <Literal>&quot;O profissional da saúde é a pessoa que trabalha em uma profissão relacionada às ciências da saúde. Entre os diversos profissionais que exercem seu fazer em ambiente hospitalar, encontram-se: médicos, enfermeiros, fisioterapeutas, nutricionistas, assistentes sociais, fonoaudiólogos, dentistas, terapeutas ocupacionais, psicólogos e biomédicos.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#ProfissionalDeSaude</IRI>
+        <Literal>https://crmto.org.br/artigos/profissional-da-saude-o-adoecer-de-quem-cuida</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ProntuarioEletronicoDoPaciente</IRI>
+        <Literal xml:lang="pt-br">um conjunto de informações, sinais e imagens registradas, geradas a partir de
+fatos, acontecimentos e situações sobre a saúde do paciente e a assistência a ele
+prestada, de caráter legal, sigiloso e científico, utilizado para possibilitar a
+comunicação entre membros da equipe multiprofissional e a continuidade da
+assistência prestada ao indivíduo.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#ProntuarioEletronicoDoPaciente</IRI>
+        <Literal>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ProntuarioEletronicoDoPaciente</IRI>
+        <Literal xml:lang="pt-br">prontuario eletronico do paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ProntuarioMariaSilva</IRI>
+        <Literal xml:lang="pt-br">Conjunto de documentos e informações clínicas organizadas de forma eletrônica pertencentes à paciente Maria Silva.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ProntuarioMariaSilva</IRI>
+        <Literal xml:lang="pt-br">Prontuario Maria Silva</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ProntuarioMariaSilva</IRI>
+        <Literal xml:lang="pt-br">Prontuário de Maria Silva</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ProtecaoDeDado</IRI>
+        <Literal xml:lang="pt-br">Garante direitos fundamentais, incluindo a inviolabilidade da intimidade, vida privada, honra e imagem das pessoas, assegurando indenização no caso de violação. Também protege o direito de acesso à informação e o sigilo de dados pessoais.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#ProtecaoDeDado</IRI>
+        <Literal>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ProtecaoDeDado</IRI>
+        <Literal xml:lang="pt-br">protecao de dado</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RadiografiaToraxJoaoSilva20231015</IRI>
+        <Literal xml:lang="en">radiografiatorax20231015</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#RegistroEletronicoDaHistoriaClinica</IRI>
+        <Literal xml:lang="pt-br">registro eletrônico da história clínica do paciente, incorpora mecanismos de geração de alertas e integra ferramentas que permitem a comunicação, de forma legível, entre diferentes profissionais,
+ entre profissionais e pacientes, e entre profissionais e hospitais e provedores de serviços complementares</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#RegistroEletronicoDaHistoriaClinica</IRI>
+        <Literal>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RegistroEletronicoDaHistoriaClinica</IRI>
+        <Literal xml:lang="pt-br">registro eletronico da historia clinica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#RelacaoMedicoPaciente</IRI>
+        <Literal xml:lang="pt-br">uma forma singular de amizade ser humano/ser humano, que deve abranger a benevolência (querer o bem do outro), a benedicência (falar bem do outro, na medida em que pode fazê-lo sem mentir), a beneficência (aceitar lealmente o que o outro é ajudando-o delicadamente a que seja o que deve ser) e a benefidecência, que é a efusão – expansão de afeto – em direção ao outro, para compartilhar com ele algo que lhe pertence intimamente, que se dá em confidência.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#RelacaoMedicoPaciente</IRI>
+        <Literal>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RelacaoMedicoPaciente</IRI>
+        <Literal xml:lang="pt-br">relacao medico paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#RelatorioDeImpactoAProtecaoDeDados</IRI>
+        <Literal>&quot;O RIPD é um instrumento importante de verificação e demonstração da conformidade do tratamento de dados pessoais realizado pela instituição e serve tanto para a análise quanto para a documentação do tratamento dos dados pessoais. O RIPD visa descrever os processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como as medidas, salvaguardas e mecanismos de mitigação de risco.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#RelatorioDeImpactoAProtecaoDeDados</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RelatorioDeImpactoAProtecaoDeDados</IRI>
+        <Literal xml:lang="pt-br">relatório de impacto à proteção de dados</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#RelatorioImpacto2024001</IRI>
+        <Literal xml:lang="pt-br">Documento de conformidade (RIPD) que analisa os riscos e medidas de segurança no tratamento de dados sensíveis.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RelatorioImpacto2024001</IRI>
+        <Literal xml:lang="pt-br">Relatório de Impacto</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#ResponsabilidadeDeGuardaDoProntuario</IRI>
+        <Literal>&quot;É importante salientar que o prontuário pertence ao paciente, mas compete ao médico, em seu consultório, e aos diretores clínicos e/ou diretores técnicos, nos estabelecimentos de saúde, a responsabilidade pela guarda dos documentos&quot; p2</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#ResponsabilidadeDeGuardaDoProntuario</IRI>
+        <Literal>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ResponsabilidadeDeGuardaDoProntuario</IRI>
+        <Literal xml:lang="en">Custodial responsibility</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#ResponsabilidadeDeGuardaDoProntuario</IRI>
+        <Literal xml:lang="pt">responsabilidade de guarda</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#RessonanciamagneticaCerebralpacienteY</IRI>
+        <Literal xml:lang="en">prontuariomariasilva</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SegurancaDaInformacao</IRI>
+        <Literal>Capacidade de sistemas assegurarem a proteção da informação quanto à disponibilidade, integridade, confidencialidade e autenticidade.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SegurancaDaInformacao</IRI>
+        <Literal>https://www.gov.br/funasa/pt-br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd/glossario-de-termos-chaves-relacionados-a-lgpd?utm_source</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SegurancaDaInformacao</IRI>
+        <Literal xml:lang="pt-br">seguranca da informacao</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SigiloDeDados</IRI>
+        <Literal>&quot;Garante direitos fundamentais, incluindo a inviolabilidade da intimidade, vida privada, honra e imagem das pessoas, assegurando indenização no caso de violação. Também protege o direito de acesso à informação e o sigilo de dados pessoais.&quot;</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SigiloDeDados</IRI>
+        <Literal>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SigiloDeDados</IRI>
+        <Literal xml:lang="pt-br">sigilo de dados</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SigiloMedico</IRI>
+        <Literal xml:lang="pt-br">Estabelece regras para a conduta dos profissionais de saúde, incluindo o dever de sigilo médico e a responsabilidade na guarda e compartilhamento de prontuários.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SigiloMedico</IRI>
+        <Literal>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SigiloMedico</IRI>
+        <Literal xml:lang="pt-br">sigilo medico</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SigiloProfissional</IRI>
+        <Literal xml:lang="pt-br">O Código de Ética Médica, no seu artigo 11, impõe o sigilo como um princípio fundamental para o exercício da medicina. No Capítulo IX estão as obrigações com o sigilo profissional. Lá estão: o dever do médico de orientar seus auxiliares e zelar para que todos respeitem o segredo profissional, e também a proibição do médico em facilitar o acesso ao prontuário por pessoas que não são obrigadas ao sigilo profissional.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SigiloProfissional</IRI>
+        <Literal>https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SigiloProfissional</IRI>
+        <Literal xml:lang="pt-br">sigilo profissional</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SisHospitalClinicas</IRI>
+        <Literal xml:lang="pt-br">Instância de Sistema de Informações em Saúde representando a plataforma tecnológica utilizada pelo Hospital das Clínicas.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SisHospitalClinicas</IRI>
+        <Literal xml:lang="pt-br">SIS Hospital das Clínicas</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SistemaDeInformacao</IRI>
+        <Literal xml:lang="pt-br">Os Sistemas de Informação (SI) são sistemas ou processos capazes de modificar os dados em informações para tomada de decisão, de maneira gerencial ou assistencial, com rapidez, eficiência e objetividade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SistemaDeInformacao</IRI>
+        <Literal>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SistemaDeInformacao</IRI>
+        <Literal xml:lang="pt-br">Sistema de informação</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SistemaDeInformacaoDaAtencaoBasica</IRI>
+        <Literal>&quot;O SIAB foi criado com a finalidade de ser um instrumento coordenador dos demais sistemas locais de saúde. Distinguia-se por retratar alguns fatores, como a realidade socioeconômica, situação de adoecimento, morte da população do território, mensuração dos serviços e das atividades de saúde e, além disso, ajudar no monitoramento da situação de saúde do território das áreas geográficas, funcionando também como vigilante epidemiológico de saúde.&quot; (p. 28-29)</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SistemaDeInformacaoDaAtencaoBasica</IRI>
+        <Literal>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SistemaDeInformacaoDaAtencaoBasica</IRI>
+        <Literal xml:lang="pt-br">Sistema de Informação da Atenção Básica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SistemaDeInformacao_da_atencao_basica</IRI>
+        <Literal xml:lang="pt-br">O SIAB foi criado com a finalidade de ser um instrumento coordenador dos demais sistemas locais de saúde. Distinguia-se por retratar alguns fatores, como a realidade socioeconômica, situação de adoecimento, morte da população do território, mensuração dos serviços e das atividades de saúde e, além disso, ajudar no monitoramento da situação de saúde do território das áreas geográficas, funcionando também como vigilante epidemiológico de saúde.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SistemaDeInformacao_da_atencao_basica</IRI>
+        <Literal>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SistemaDeInformacao_da_atencao_basica</IRI>
+        <Literal xml:lang="pt-br">sistema de informacao da atencao basica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SistemaDeInformacoesEmSaude</IRI>
+        <Literal xml:lang="pt-br">Os sistemas de informações em saúde têm por objetivo instrumentalizar e apoiar a gestão dentro das unidades de saúde, e por consequência otimizar a prestação de serviços.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SistemaDeInformacoesEmSaude</IRI>
+        <Literal>https://revista.uepb.edu.br/racin/article/view/4021/2975</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SistemaDeInformacoesEmSaude</IRI>
+        <Literal xml:lang="pt-br">sistema de informacao em saude</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#SmartContract</IRI>
+        <Literal xml:lang="pt-br">&quot;A SC é um protocolo de transação computadorizado que executa os termos de um contrato
+(Szabo, 1994)&quot; p. 6</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#SmartContract</IRI>
+        <Literal>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#SmartContract</IRI>
+        <Literal xml:lang="pt-br">smart contract</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TermoDeUso</IRI>
+        <Literal xml:lang="pt-br">O Termo de Uso advém de a consciência do controlador e operador ser transparente com o titular de dados pessoais e comunicar como as atividades de tratamento desses dados observam os princípios dispostos no art. 6º da LGPD.</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#TermoDeUso</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TermoDeUso</IRI>
+        <Literal xml:lang="pt-br">termo de uso</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#Transparencia</IRI>
+        <Literal xml:lang="pt-br">&quot;ter a visualização de
+qualquer transação&quot; p. 11</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#Transparencia</IRI>
+        <Literal>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#Transparencia</IRI>
+        <Literal xml:lang="pt-br">transparencia</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:comment"/>
+        <IRI>#TratamentoDeDadoPessoal</IRI>
+        <Literal xml:lang="pt-br">Toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:isDefinedBy"/>
+        <IRI>#TratamentoDeDadoPessoal</IRI>
+        <Literal>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#TratamentoDeDadoPessoal</IRI>
+        <Literal xml:lang="pt-br">tratamento de dado pessoal</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#armazena</IRI>
+        <Literal xml:lang="pt-br">armazena</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#assegura</IRI>
+        <Literal xml:lang="pt-br">assegura</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#autoriza</IRI>
+        <Literal xml:lang="pt-br">autoriza</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataAtualizacao</IRI>
+        <Literal xml:lang="pt-br">Data de Atualização</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataAuditoria</IRI>
+        <Literal xml:lang="pt-br">Data de Auditoria</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataColeta</IRI>
+        <Literal xml:lang="pt-br">Data de Coleta</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataConsentimento</IRI>
+        <Literal xml:lang="pt-br">data consentimento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataCriacao</IRI>
+        <Literal xml:lang="pt-br">Data Criação</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataFornecimento</IRI>
+        <Literal xml:lang="pt-br">Data de Fornecimento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataImplantacao</IRI>
+        <Literal xml:lang="pt-br">Data de Implantação</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataNascimento</IRI>
+        <Literal xml:lang="pt-br">Data de Nascimento</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#dataValidade</IRI>
+        <Literal xml:lang="pt-br">Data de Validade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#eTitularDe</IRI>
+        <Literal xml:lang="pt-br">e titular de</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#especialidade</IRI>
+        <Literal xml:lang="pt-br">especialidade</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#formatoDoArquivo</IRI>
+        <Literal xml:lang="pt-br">Formato do Arquivo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#genero</IRI>
+        <Literal xml:lang="pt-br">Genero</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#idProntuario</IRI>
+        <Literal xml:lang="pt-br">Id prontuario</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#nome</IRI>
+        <Literal xml:lang="pt-br">nome</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#numeroProtocolo</IRI>
+        <Literal xml:lang="pt-br">numero protocolo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#numeroRegistroProfissional</IRI>
+        <Literal xml:lang="pt-br">numero registro profissional</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#possuiAssinaturaDigital</IRI>
+        <Literal xml:lang="pt-br">Possui Assinatura Digital</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#preserva</IRI>
+        <Literal xml:lang="pt-br">preserva</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#protege</IRI>
+        <Literal xml:lang="pt-br">protege</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#requer</IRI>
+        <Literal xml:lang="pt-br">requer</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#resolucao</IRI>
+        <Literal xml:lang="pt-br">Resolução</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#supervisiona</IRI>
+        <Literal xml:lang="pt-br">supervisiona</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#tamanhoArquivo</IRI>
+        <Literal xml:lang="pt-br">Tamanho do Arquivo</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#trata</IRI>
+        <Literal xml:lang="pt-br">trata</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#valida</IRI>
+        <Literal xml:lang="pt-br">valida</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#verifica</IRI>
+        <Literal xml:lang="pt-br">verifica</Literal>
+    </AnnotationAssertion>
+    <AnnotationAssertion>
+        <AnnotationProperty abbreviatedIRI="rdfs:label"/>
+        <IRI>#versao</IRI>
+        <Literal xml:lang="pt-br">Versão do Sistema</Literal>
+    </AnnotationAssertion>
+</Ontology>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
