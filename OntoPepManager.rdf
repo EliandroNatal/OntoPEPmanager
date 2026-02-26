@@ -1,0 +1,2004 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26/"
+     xml:base="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-26="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#classesDeUsuarios -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#classesDeUsuarios"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#delimitacaoDoEscopoDeCobertura -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#delimitacaoDoEscopoDeCobertura"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dominio -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dominio"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#grauDeFormalidade -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#grauDeFormalidade"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#propositoGeral -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#propositoGeral"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#tipoDaOntologia -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#tipoDaOntologia"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#usoPretendido -->
+
+    <owl:AnnotationProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#usoPretendido"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Datatypes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.w3.org/2001/XMLSchema#date -->
+
+    <rdfs:Datatype rdf:about="http://www.w3.org/2001/XMLSchema#date"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#armazena -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#armazena">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#armazenadoEm"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Blockchain"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SmartContract"/>
+        <rdfs:label xml:lang="pt-br">armazena</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#armazenadoEm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#armazenadoEm">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#BancoDeDados"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#assegura -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#assegura">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticacao"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CertificadoDigital"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticidade"/>
+        <rdfs:label xml:lang="pt-br">assegura</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#asseguraGuardaDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#asseguraGuardaDe">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ResponsabilidadeDeGuardaDoProntuario"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#autentica -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#autentica">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AssinaturaDigital"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#autoriza -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#autoriza">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+        <rdfs:label xml:lang="pt-br">autoriza</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#disponibilizaInformacao -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#disponibilizaInformacao">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InformacaoClinica"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#documentaInformacaoDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#documentaInformacaoDe">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InformacaoClinica"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#documentadaEm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#documentadaEm">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ComunicacaoClinica"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eAtribuidoA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eAtribuidoA">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eProprietarioDe"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Ator"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eProprietarioDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eProprietarioDe">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eProtegidoPor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eProtegidoPor">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloProfissional"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eResponsabilidadeDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eResponsabilidadeDe">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eResponsavelPor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eResponsavelPor">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eTitularDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eTitularDe">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal"/>
+        <rdfs:label xml:lang="pt-br">e titular de</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#elaboraRelatorioDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#elaboraRelatorioDe">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Encarregado"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelatorioDeImpactoAProtecaoDeDados"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#estabeleceRegrasPara -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#estabeleceRegrasPara">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#LeiGeralDeProtecaoDeDadosPessoais"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CompartilhamentoDeDado"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#executadoEm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#executadoEm">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SmartContract"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Blockchain"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#exigeConsentimento -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#exigeConsentimento">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CompartilhamentoDeDado"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#fiscaliza -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#fiscaliza">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutoridadeNacionalDeProtecaoDeDados"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+        <owl:propertyDisjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#trata"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#fornece -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#fornece">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#garante -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#garante">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CertificadoDigital"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticidade"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#mantemSigiloDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#mantemSigiloDe">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloProfissional"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoalSensivel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#monitoraTratamentoDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#monitoraTratamentoDe">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Encarregado"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#permite -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#permite">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#permitir -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#permitir">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#registraDadosEm -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#registraDadosEm">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtencaoPrimariaASaude"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacaoDaAtencaoBasica"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#registraInformacao -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#registraInformacao">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InformacaoClinica"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#reguladaPor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#reguladaPor">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelacaoMedicoPaciente"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoDeEticaMedica"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#sujeItaA -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#sujeItaA">
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ComunicacaoClinica"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloProfissional"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#supervisionaTratamentoDe -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#supervisionaTratamentoDe">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Encarregado"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#trata -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#trata">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Operador"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal"/>
+        <rdfs:label xml:lang="pt-br">trata</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#valida -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#valida">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AssinaturaDigital"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:label xml:lang="pt-br">valida</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#verifica -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#verifica">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Auditoria"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Integridade"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao"/>
+        <rdfs:label xml:lang="pt-br">verifica</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataAtualizacao -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataAtualizacao">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InventarioDeDadoPessoal"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label xml:lang="pt-br">Data de Atualização</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataAuditoria -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataAuditoria">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Auditoria"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label xml:lang="pt-br">Data de Auditoria</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataColeta -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataColeta">
+        <rdfs:label xml:lang="pt-br">Data de Coleta</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataConsentimento -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataConsentimento">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <rdfs:label xml:lang="pt-br">data consentimento</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataCriacao -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataCriacao">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label xml:lang="pt-br">Data Criação</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataFornecimento -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataFornecimento">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label xml:lang="pt-br">Data de Fornecimento</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataImplantacao -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataImplantacao">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacoesEmSaude"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label xml:lang="pt-br">Data de Implantação</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataNascimento -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataNascimento">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label xml:lang="pt-br">Data de Nascimento</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataValidade -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataValidade">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CertificadoDigital"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+        <rdfs:label xml:lang="pt-br">Data de Validade</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#especialidade -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#especialidade">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">especialidade</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#formatoDoArquivo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#formatoDoArquivo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">Formato do Arquivo</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#genero -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#genero">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">Genero</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#idProntuario -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#idProntuario">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente"/>
+        <rdfs:label xml:lang="pt-br">Id prontuario</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#nome -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#nome">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">nome</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroProtocolo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroProtocolo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PesquisaEmSaude"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">numero protocolo</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroRegistroProfissional -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroRegistroProfissional">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">numero registro profissional</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#possuiAssinaturaDigital -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#possuiAssinaturaDigital">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+        <rdfs:label xml:lang="pt-br">Possui Assinatura Digital</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#resolucao -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#resolucao">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">Resolução</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#tamanhoArquivo -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#tamanhoArquivo">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+        <rdfs:label xml:lang="pt-br">Tamanho do Arquivo</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#temDataAuditoria -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#temDataAuditoria"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#temIDProntuario -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#temIDProntuario"/>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#versao -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#versao">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacoesEmSaude"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+        <rdfs:label xml:lang="pt-br">Versão do Sistema</rdfs:label>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AcessoAoDado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AcessoAoDado">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DigitalizacaoDeDocumento"/>
+        <rdfs:comment xml:lang="pt-br">Determina que documentos de valor histórico ou probatório, incluindo prontuários médicos, devem ser preservados e protegidos, regulando seu acesso e gestão.</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">acesso ao dado</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AgenteDeTratamento -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AgenteDeTratamento">
+        <rdfs:comment>&quot;Os agentes de tratamento são o controlador (pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais) e o operador (pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador e de acordo com suas instruções).&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/mdr/pt-br/acesso-a-informacao/perguntas-frequentes/perguntas-e-respostas-frequentes-sobre-lgpd/quem-sao-os-agentes-de</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">agente de tratamento</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AssinaturaDigital -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AssinaturaDigital">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticacao"/>
+        <rdfs:comment>&quot;Define o prontuário do paciente como documento único, sigiloso e essencial para a comunicação entre profissionais de saúde, estabelecendo normas para sua preservação.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">assinatura digital</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtencaoPrimariaASaude -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtencaoPrimariaASaude">
+        <rdfs:comment>&quot;A APS é uma coluna de sustentação do sistema de saúde. Por ser um plano de organização, faz alusão a uma forma singular de adequar, redefinir e refazer os diferentes recursos do sistema para sanar as falhas, necessidades e representações da comunidade (MENDES, 2002).&quot; (p. 24)</rdfs:comment>
+        <rdfs:isDefinedBy>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">atenção primaria a saude</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica">
+        <rdfs:comment>&quot;As atividades de consultas e tratamento médico prestado a pacientes&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://drive.prefeitura.sp.gov.br/cidade/secretarias/upload/chamadas/4_-_atividade_mdica_ambulatorial_com_recursos_para_realizao_de_procedimentos_cirrgicos_1470428328.pdf</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">atividade clinica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Ator -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Ator">
+        <rdfs:label xml:lang="pt-br">ator</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Auditoria -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Auditoria">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#verifica"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Integridade"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#temDataAuditoria"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticacao"/>
+        <rdfs:comment xml:lang="pt-br">processo de assegurar que a atividade de um usuário possa ser devidamente registrada e revista para detectar eventos suspeitos.</rdfs:comment>
+        <rdfs:isDefinedBy>https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">auditoria</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticacao -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticacao">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao"/>
+        <rdfs:comment xml:lang="pt-br">processo pelo qual a identidade de uma pessoa possa ser verificada.</rdfs:comment>
+        <rdfs:isDefinedBy xml:lang="pt-br">https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">autenticacao</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticidade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticidade">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CertificadoDigital"/>
+        <rdfs:isDefinedBy>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">autenticidade</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutonomiaMedica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutonomiaMedica">
+        <rdfs:comment>&quot;O médico exercerá sua profissão com autonomia, não sendo obrigado a prestar serviços que contrariem os ditames de sua consciência ou a quem não deseje, excetuadas as situações de ausência de outro médico, em caso de urgência ou emergência, ou quando sua recusa possa trazer danos à saúde do paciente.&quot; p. 461</rdfs:comment>
+        <rdfs:isDefinedBy>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">autonomia medica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutoridadeNacionalDeProtecaoDeDados -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutoridadeNacionalDeProtecaoDeDados">
+        <rdfs:comment>&quot;Tem a missão de regular o setor de tratamento de dados pessoais. Está autorizada, portanto, a agir em proteção aos princípios e fundamentos da LGPD.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">autoridade nacional de proteção de dados</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#BancoDeDados -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#BancoDeDados">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao"/>
+        <rdfs:comment xml:lang="pt-br">conjunto de arquivos relacionados entre si com registros sobre pessoas, lugares ou coisas</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.monografias.ufop.br/bitstream/35400000/1985/1/MONOGRAFIA_SistemaWebGerenciamento.pdf</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">banco de dados</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Blockchain -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Blockchain">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao"/>
+        <rdfs:comment xml:lang="pt-br">&quot;a Blockchain propicia um sistema inviolável para se registrar as ações na SC e que
+possibilita sincronizar as ações estabelecidas e desenvolvidas dentro de um SC como compra, venda,
+confirmação de entrega, conversão de moedas, reajustes, emissão de documentos digitais, registro
+contábil em um livro caixa digital, compartilhamento de informação com os participantes da rede e
+pagamentos de impostos e direitos, todos em tempo real, sem a possibilidade de erros de cálculos, sem
+o risco de atraso de pagamento ou não cumprimento de algum termo contratual estabelecido dentro do
+SC (Swan, 2015)&quot; p. 6</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">blockchain</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CertificadoDigital -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CertificadoDigital">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:comment xml:lang="pt-br">O certificado digital, de forma simples, pode ser entendido como um arquivo de computador que identifica uma pessoa física ou jurídica no mundo digital; sua emissão é de responsabilidade da ICP-Brasil.</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.scielo.br/j/rbem/a/JgjRCsnkb9qwjdg7JJZxVyq/?lang=pt</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">certificado digital</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoDeEticaMedica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoDeEticaMedica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoRegulador"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <rdfs:comment xml:lang="pt-br">O médico exercerá sua profissão com autonomia, não sendo obrigado a prestar serviços que contrariem os ditames de sua consciência ou a quem não deseje, excetuadas as situações de ausência de outro médico, em caso de urgência ou emergência, ou quando sua recusa possa trazer danos à saúde do paciente.</rdfs:comment>
+        <rdfs:isDefinedBy>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">codigo de etica medica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoInternacionalDeDoencasCid -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoInternacionalDeDoencasCid">
+        <rdfs:isDefinedBy>https://aberto.univem.edu.br/bitstream/handle/11077/990/TCC.pdf?sequence=1&amp;isAllowed=y</rdfs:isDefinedBy>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CompartilhamentoDeDado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CompartilhamentoDeDado">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#GestaoDeDado"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+        <rdfs:comment>“comunicação, disseminação, transferência internacional, interconexão de dados pessoais ou uso compartilhado de bases de dados…”</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/capes/en/access-to-information/privacy-and-personal-data-protection/glossary?utm_source</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">compartilhamento de dado</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ComunicacaoClinica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ComunicacaoClinica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#documentadaEm"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RegistroEletronicoDaHistoriaClinica"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="pt-br">ser compreendido por outros profissionais para que seja possível dar continuidade ao tratamento de um paciente e sua legibilidade é exigida no código de ética da profissão</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">comunicacao clinica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ComunicacaoMultiprofissional -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ComunicacaoMultiprofissional">
+        <rdfs:comment>&quot;comunicação entre os membros da equipe de saúde a partir do que está sendo registrado&quot; p. 9488.</rdfs:comment>
+        <rdfs:isDefinedBy>https://periodicos.ufpe.br/revistas/index.php/revistaenfermagem/article/view/10891/12147</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">comunicação multiprofissional</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Confidencialidade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Confidencialidade">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado"/>
+        <rdfs:comment xml:lang="pt-br">necessidade de proteger informações sensíveis de forma a não serem vistas indiscriminadamente.</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">confidencialidade</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoRegulador"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PoliticaDePrivacidade"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoDeUso"/>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataConsentimento"/>
+        </owl:hasKey>
+        <rdfs:comment xml:lang="pt-br">O consentimento do titular é a permissão dada por meio de uma declaração para que a empresa possa coletar e utilizar dados específicos para uma finalidade previamente determinada e esclarecida.</rdfs:comment>
+        <rdfs:isDefinedBy>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">consentimento</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ContratoDigital -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ContratoDigital">
+        <rdfs:comment>&quot;O contrato feito em ambiente digital é um acordo de vontade entre duas ou mais partes que formalizam o negócio jurídico por meio de um documento em formato eletrônico.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.totvs.com/blog/gestao-para-assinatura-de-documentos/contrato-digital/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">contrato digital</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Controlador -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Controlador">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AgenteDeTratamento"/>
+        <rdfs:comment xml:lang="pt-br">Pessoa natural ou jurídica, de direito público ou privado, a quem competem as decisões referentes ao tratamento de dados pessoais (inciso VI do art. 5º da LGPD).</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">controlador</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Criptografia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Criptografia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado">
+        <rdfs:comment>“informação relacionada a pessoa natural identificada ou identificável.”</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoAnonimizado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoAnonimizado">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPseudonimizado"/>
+        <rdfs:comment>&quot;Dado anonimizado é qualquer dado pessoal que, submetido a meios técnicos razoáveis, passe a não mais identificar ou a proporcionar a identificação de uma pessoa natural, direta ou indiretamente, de maneira definitiva e irreversível.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado anonimizado</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eAtribuidoA"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado"/>
+        <rdfs:comment>&quot;A LGPD adota um conceito aberto de dado pessoal, definido como a informação relacionada a uma pessoa natural identificada ou identificável.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado pessoal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoalSensivel -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoalSensivel">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal"/>
+        <rdfs:comment>&quot;Dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural. (Art. 5º, inciso II).&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado sensivel</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPseudonimizado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPseudonimizado">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado"/>
+        <rdfs:comment>&quot;Dados pseudonimizados são aqueles dados que, submetidos a tratamento, não oferecem a possibilidade de associação, direta ou indireta, a um indivíduo, senão pelo uso de informação adicional mantida separadamente pelo controlador em ambiente seguro.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado pseudonimizado</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadosClinicos -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadosClinicos">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoalSensivel"/>
+        <rdfs:comment>&quot;A expressão dados clínicos se refere às informações sobre o paciente, utilizadas para fins de assistência, questões administrativas hospitalares, pesquisa relacionada à saúde e à doença do paciente. Os dados clínicos podem ser armazenados de forma estruturada: valores laboratoriais, sinais vitais, entre outros. Também podem ser armazenados na forma de dados não estruturados: texto livre, narrativas da consulta médica, relatórios e demais atendimentos (Mosley, 2009).&quot; p. 3</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.scielo.br/j/eb/a/KFFjTLpjh395yckc963KCFv/?lang=pt</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado clinico</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DigitalizacaoDeDocumento -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DigitalizacaoDeDocumento">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:comment xml:lang="pt-br">&quot;A digitalização de documentos é o processo de conversão de arquivos físicos (papel) para formatos eletrônicos (PDF, JPEG, TIFF) usando scanners, softwares ou câmeras.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/agu/pt-br/assuntos-1/Publicacoes/cartilhas/manualdedigitalizacao.pdf</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">digitalizacao de documento</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento">
+        <rdfs:comment>“Unidade de registro de informações, qualquer que seja o suporte ou formato. 
+”</rdfs:comment>
+        <rdfs:isDefinedBy>https://acervonet.com.br/blog/o-que-e-documento-tudo-o-que-voce-precisa-saber/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">documento</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:comment>&quot;é um documento multimídia, haja vista que em sua estrutura podem ser encontrados textos verbais e não verbais (sons- batidas do coração, imagens e símbolos).&quot; p 44</rdfs:comment>
+        <rdfs:isDefinedBy>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">documento multimidia</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoRegulador -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoRegulador">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:comment>é um documento que estabelece regras, diretrizes ou características para atividades ou seus resultados. É um termo genérico que engloba documentos como normas, especificações técnicas, códigos de prática e regulamentos</rdfs:comment>
+        <rdfs:isDefinedBy>https://pt.wikipedia.org/wiki/Documento_normativo#:~:text=Documento%20normativo%20%C3%A9%20um%20documento,para%20atividades%20ou%20seus%20resultados.</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">documento regulador</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Encarregado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Encarregado">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AgenteDeTratamento"/>
+        <rdfs:comment xml:lang="pt-br">Corresponde a uma pessoa inequivocamente investida nessa função (que, na legislação europeia, corresponde ao Data Protection Officer – DPO). Sua incumbência é de fazer a intermediação entre o titular e os agentes de tratamento, assim como entre estes agentes e a ANPD (inciso VII do art. 5º da LGPD).</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">encarregado</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Ethereum -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Ethereum">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Blockchain"/>
+        <rdfs:comment xml:lang="pt-br">&quot; é como um computador mundial que se aproxima de
+uma máquina virtual, denominada como Ethereum Virtual Machine (EVM), com uma linguagem de
+computação completa, também conhecida como linguagem de Turing, capaz de resolver diversos
+problemas usando linguagem computacional de script universal conhecida como solidity&quot; p. 9</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">ethereum</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EticaMedica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EticaMedica">
+        <rdfs:comment>&quot;o termômetro que regula o relacionamento humano, conferindo a ele condições satisfatórias para o desenvolvimento da potencialidade de cada um, buscando o conceito de ‘viver bem’.&quot; p. 458</rdfs:comment>
+        <rdfs:isDefinedBy>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">etica médica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EvidenciasEmSaude -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EvidenciasEmSaude">
+        <rdfs:comment>&quot;informações clínicas da comunidade assistida, gerando evidências que poderão ser relacionadas e comparadas às fontes de evidências bibliográficas&quot; p. 96-97</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.revistas.usp.br/incid/article/view/42353</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">evidências em saúde</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#GestaoDaInformacao -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#GestaoDaInformacao">
+        <rdfs:comment>&quot;A gestão da informação é um conjunto de estratégias que visa identificar as necessidades informacionais, mapear os fluxos formais de informação nos diferentes ambientes da organização, assim como sua coleta, filtragem, análise, organização, armazenagem e disseminação, objetivando apoiar o desenvolvimento das atividades cotidianas e a tomada de decisão no ambiente corporativo.&quot; (Valentim, 2004).</rdfs:comment>
+        <rdfs:isDefinedBy>https://revista.uepb.edu.br/racin/article/view/4021/2975</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">gestão da informação</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#GestaoDeDado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#GestaoDeDado">
+        <rdfs:comment xml:lang="pt-br">A gestão de dados é responsável por melhorar o processo de trabalho em saúde, por meio de um sistema que seja capaz de administrar os recursos internos e externos de uma instituição para produzir informações para a prática profissional, com a coleta, o processamento, a análise, a interpretação, a relação e a transmissão dos dados sobre uma instituição para entender as necessidades informacionais e disponibilizá-las para a solução de problemas de uma entidade</rdfs:comment>
+        <rdfs:isDefinedBy>https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">gestao de dados</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InformacaoClinica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InformacaoClinica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadosClinicos"/>
+        <rdfs:comment xml:lang="pt-br">Os registros efetuados no prontuário [...] voltam-se ao intercâmbio de informações e dados que tentam explicar, compreender e representar os estados de saúde do paciente.</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.revistas.usp.br/incid/article/view/42353</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">informacao clinica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Integridade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Integridade">
+        <rdfs:comment>&quot;mecanismos de geração de alertas e integra ferramentas que permitem a comunicação, de forma legível, entre diferentes profissionais, [...] garantindo a integridade das informações&quot; .p4</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">integridade</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Interoperabilidade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Interoperabilidade">
+        <rdfs:comment>&quot;A interoperabilidade é entendida como o processo que possibilita a comunicação entre hardware e software de modo que seja efetivada a troca de dados e informações (Miranda e Bentes Pinto, 2015, p. 2)&quot; p. 147</rdfs:comment>
+        <rdfs:isDefinedBy>https://revista.uepb.edu.br/racin/article/view/4021/2975</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">interoperabilidade</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InventarioDeDadoPessoal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InventarioDeDadoPessoal">
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+        <rdfs:comment xml:lang="pt-br">O IDP atende à determinação da Lei nº 13.709/2018 no que se refere à manutenção de registro do levantamento do tratamento de dados pessoais realizado pela instituição. Consiste no registro das operações de tratamento dos dados pessoais realizadas pela instituição (art. 37 da LGPD).</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">inventario de dado pessoal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#LeiGeralDeProtecaoDeDadosPessoais -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#LeiGeralDeProtecaoDeDadosPessoais">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoRegulador"/>
+        <rdfs:comment xml:lang="pt-br">A Lei Geral de Proteção de Dados Pessoais- LGPD (Lei nº 13.709, de 14 de agosto de 2018), entrou em vigor em 18 de setembro de 2020. Visa proteger os direitos fundamentais de liberdade e de privacidade e a livre formação da personalidade de cada indivíduo.</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">lei geral de protecao de dados pessoais</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Operador -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Operador">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AgenteDeTratamento"/>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacaoDaAtencaoBasica"/>
+        <rdfs:comment xml:lang="pt-br">Pessoa natural ou jurídica, de direito público ou privado, que realiza o tratamento de dados pessoais em nome do controlador (inciso VII do art. 5º da LGPD).</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">operador</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#eTitularDe"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#temIDProntuario"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#dataNascimento"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#idProntuario"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:disjointWith rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#idProntuario"/>
+        </owl:hasKey>
+        <rdfs:comment>&quot;pessoa que está doente&quot; p. 13</rdfs:comment>
+        <rdfs:isDefinedBy>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">paciente</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PesquisaClinica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PesquisaClinica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica"/>
+        <rdfs:isDefinedBy>https://www.gov.br/iec/pt-br/assuntos/pesquisa/nucleo-de-pesquisas-clinicas/o-que-sao-pesquisas-clinicas?utm_source</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">pesquisa clinica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PesquisaEmSaude -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PesquisaEmSaude">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroProtocolo"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="pt-br">pesquisa envolvendo seres humanos, exigindo consentimento informado e proteção dos dados pessoais dos participantes, inclusive em estudos envolvendo registros médicos</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">pesquisa em saude</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Ator"/>
+        <rdfs:comment>“pessoa natural a quem se referem os dados pessoais que são objeto de tratamento.”</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">pessoa fisica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaJuridica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaJuridica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Ator"/>
+        <rdfs:comment>&quot;pessoa jurídica designa uma entidade que pode ser detentora de direitos e obrigações e à qual se atribui personalidade jurídica. No direito brasileiro, sua regulamentação encontra grande parte do fundamento legal no Código Civil desse país, entre outros documentos normativos.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://pt.wikipedia.org/wiki/Pessoa_jur%C3%ADdica</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">pessoa juridica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PoliticaDePrivacidade -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PoliticaDePrivacidade">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:comment xml:lang="pt-br">Política de Privacidade é um documento informativo pelo qual o prestador de serviço transparece ao usuário a forma como o serviço realiza o tratamento dos dados pessoais e como fornece privacidade ao usuário.</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">politica de privacidade</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PreservacaoEletronica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PreservacaoEletronica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado"/>
+        <rdfs:comment xml:lang="pt-br">&quot;Orienta sobre boas práticas para a digitalização de prontuários médicos e sua preservação em formato eletrônico, garantindo segurança e autenticidade.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">preservacao eletronica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PrivacyByDesign -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PrivacyByDesign">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado"/>
+        <rdfs:comment xml:lang="pt-br">Privacy by design (privacidade desde a concepção) diz respeito ao emprego de meios para se preservar a privacidade durante todo o ciclo de vida dos dados pessoais. No caso, a privacidade é base para a arquitetura dos sistemas e processos desenvolvidos, de modo a possibilitar, pelo formato disponibilizado e pelo serviço prestado, condições que permitam ao titular de dados pessoais preservar a sua privacidade e o formato em que ocorre o tratamento dos seus dados.</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">privacy by design</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#especialidade"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroRegistroProfissional"/>
+                        <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PessoaFisica"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#especialidade"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroRegistroProfissional"/>
+                <owl:someValuesFrom rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <owl:hasKey rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#numeroRegistroProfissional"/>
+        </owl:hasKey>
+        <rdfs:comment>&quot;O profissional da saúde é a pessoa que trabalha em uma profissão relacionada às ciências da saúde. Entre os diversos profissionais que exercem seu fazer em ambiente hospitalar, encontram-se: médicos, enfermeiros, fisioterapeutas, nutricionistas, assistentes sociais, fonoaudiólogos, dentistas, terapeutas ocupacionais, psicólogos e biomédicos.&quot;</rdfs:comment>
+        <rdfs:comment xml:lang="pt-br">profissional de saude</rdfs:comment>
+        <rdfs:isDefinedBy>https://crmto.org.br/artigos/profissional-da-saude-o-adoecer-de-quem-cuida</rdfs:isDefinedBy>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RegistroEletronicoDaHistoriaClinica"/>
+        <rdfs:comment xml:lang="pt-br">um conjunto de informações, sinais e imagens registradas, geradas a partir de
+fatos, acontecimentos e situações sobre a saúde do paciente e a assistência a ele
+prestada, de caráter legal, sigiloso e científico, utilizado para possibilitar a
+comunicação entre membros da equipe multiprofissional e a continuidade da
+assistência prestada ao indivíduo.</rdfs:comment>
+        <rdfs:isDefinedBy>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">prontuario eletronico do paciente</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado">
+        <rdfs:comment xml:lang="pt-br">Garante direitos fundamentais, incluindo a inviolabilidade da intimidade, vida privada, honra e imagem das pessoas, assegurando indenização no caso de violação. Também protege o direito de acesso à informação e o sigilo de dados pessoais.</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">protecao de dado</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RegistroEletronicoDaHistoriaClinica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RegistroEletronicoDaHistoriaClinica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+        <rdfs:comment xml:lang="pt-br">registro eletrônico da história clínica do paciente, incorpora mecanismos de geração de alertas e integra ferramentas que permitem a comunicação, de forma legível, entre diferentes profissionais,
+ entre profissionais e pacientes, e entre profissionais e hospitais e provedores de serviços complementares</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">registro eletronico da historia clinica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelacaoMedicoPaciente -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelacaoMedicoPaciente">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica"/>
+        <rdfs:comment xml:lang="pt-br">uma forma singular de amizade ser humano/ser humano, que deve abranger a benevolência (querer o bem do outro), a benedicência (falar bem do outro, na medida em que pode fazê-lo sem mentir), a beneficência (aceitar lealmente o que o outro é ajudando-o delicadamente a que seja o que deve ser) e a benefidecência, que é a efusão – expansão de afeto – em direção ao outro, para compartilhar com ele algo que lhe pertence intimamente, que se dá em confidência.</rdfs:comment>
+        <rdfs:isDefinedBy>https://revistabioetica.cfm.org.br/revista_bioetica/article/view/576/548</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">relacao medico paciente</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelatorioDeImpactoAProtecaoDeDados -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelatorioDeImpactoAProtecaoDeDados">
+        <rdfs:comment>&quot;O RIPD é um instrumento importante de verificação e demonstração da conformidade do tratamento de dados pessoais realizado pela instituição e serve tanto para a análise quanto para a documentação do tratamento dos dados pessoais. O RIPD visa descrever os processos de tratamento de dados pessoais que podem gerar riscos às liberdades civis e aos direitos fundamentais, bem como as medidas, salvaguardas e mecanismos de mitigação de risco.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">relatório de impacto à proteção de dados</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ResponsabilidadeDeGuardaDoProntuario -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ResponsabilidadeDeGuardaDoProntuario">
+        <rdfs:comment>&quot;É importante salientar que o prontuário pertence ao paciente, mas compete ao médico, em seu consultório, e aos diretores clínicos e/ou diretores técnicos, nos estabelecimentos de saúde, a responsabilidade pela guarda dos documentos&quot; p2</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.periodicosibepes.org.br/index.php/reinfo/article/view/168/65</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="en">Custodial responsibility</rdfs:label>
+        <rdfs:label xml:lang="pt">responsabilidade de guarda</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado"/>
+        <rdfs:comment>Capacidade de sistemas assegurarem a proteção da informação quanto à disponibilidade, integridade, confidencialidade e autenticidade.</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/funasa/pt-br/acesso-a-informacao/lei-geral-de-protecao-de-dados-pessoais-lgpd/glossario-de-termos-chaves-relacionados-a-lgpd?utm_source</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">seguranca da informacao</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloDeDados -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloDeDados">
+        <rdfs:comment>&quot;Garante direitos fundamentais, incluindo a inviolabilidade da intimidade, vida privada, honra e imagem das pessoas, assegurando indenização no caso de violação. Também protege o direito de acesso à informação e o sigilo de dados pessoais.&quot;</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">sigilo de dados</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloMedico -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloMedico">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloProfissional"/>
+        <rdfs:comment xml:lang="pt-br">Estabelece regras para a conduta dos profissionais de saúde, incluindo o dever de sigilo médico e a responsabilidade na guarda e compartilhamento de prontuários.</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.gov.br/ebserh/pt-br/hospitais-universitarios/regiao-sul/hu-ufsc/comunicacao/noticias/leis-regulam-acesso-ao-prontuario-e-defendem-privacidade-do-paciente</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">sigilo medico</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloProfissional -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloProfissional">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado"/>
+        <rdfs:comment xml:lang="pt-br">O Código de Ética Médica, no seu artigo 11, impõe o sigilo como um princípio fundamental para o exercício da medicina. No Capítulo IX estão as obrigações com o sigilo profissional. Lá estão: o dever do médico de orientar seus auxiliares e zelar para que todos respeitem o segredo profissional, e também a proibição do médico em facilitar o acesso ao prontuário por pessoas que não são obrigadas ao sigilo profissional.</rdfs:comment>
+        <rdfs:isDefinedBy>https://ojs.letras.up.pt/index.php/prismacom/article/view/1822/1658</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">sigilo profissional</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao">
+        <rdfs:comment xml:lang="pt-br">Os Sistemas de Informação (SI) são sistemas ou processos capazes de modificar os dados em informações para tomada de decisão, de maneira gerencial ou assistencial, com rapidez, eficiência e objetividade</rdfs:comment>
+        <rdfs:isDefinedBy>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">Sistema de informação</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacaoDaAtencaoBasica -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacaoDaAtencaoBasica">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacoesEmSaude"/>
+        <rdfs:comment>&quot;O SIAB foi criado com a finalidade de ser um instrumento coordenador dos demais sistemas locais de saúde. Distinguia-se por retratar alguns fatores, como a realidade socioeconômica, situação de adoecimento, morte da população do território, mensuração dos serviços e das atividades de saúde e, além disso, ajudar no monitoramento da situação de saúde do território das áreas geográficas, funcionando também como vigilante epidemiológico de saúde.&quot; (p. 28-29)</rdfs:comment>
+        <rdfs:isDefinedBy>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">Sistema de Informação da Atenção Básica</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacoesEmSaude -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacoesEmSaude">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao"/>
+        <rdfs:comment xml:lang="pt-br">Os sistemas de informações em saúde têm por objetivo instrumentalizar e apoiar a gestão dentro das unidades de saúde, e por consequência otimizar a prestação de serviços.</rdfs:comment>
+        <rdfs:isDefinedBy>https://revista.uepb.edu.br/racin/article/view/4021/2975</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">sistema de informacao em saude</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SmartContract -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SmartContract">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ContratoDigital"/>
+        <rdfs:comment xml:lang="pt-br">&quot;A SC é um protocolo de transação computadorizado que executa os termos de um contrato
+(Szabo, 1994)&quot; p. 6</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">smart contract</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoDeUso -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoDeUso">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+        <rdfs:comment xml:lang="pt-br">O Termo de Uso advém de a consciência do controlador e operador ser transparente com o titular de dados pessoais e comunicar como as atividades de tratamento desses dados observam os princípios dispostos no art. 6º da LGPD.</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">termo de uso</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Transparencia -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Transparencia">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProtecaoDeDado"/>
+        <rdfs:comment xml:lang="pt-br">&quot;ter a visualização de
+qualquer transação&quot; p. 11</rdfs:comment>
+        <rdfs:isDefinedBy>https://www.scielo.br/j/rac/a/PRYrwJtnXYsPTHKxKhz4kfJ/</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">transparencia</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#trata"/>
+                        <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AtividadeClinica"/>
+        <rdfs:comment xml:lang="pt-br">Toda operação realizada com dados pessoais, como as que se referem a coleta, produção, recepção, classificação, utilização, acesso, reprodução, transmissão, distribuição, processamento, arquivamento, armazenamento, eliminação, avaliação ou controle da informação, modificação, comunicação, transferência, difusão ou extração</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">tratamento de dado pessoal</rdfs:label>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ANPD -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ANPD">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutoridadeNacionalDeProtecaoDeDados"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AnamneseJoaoSilva001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AnamneseJoaoSilva001">
+        <untitled-ontology-26:dataCriacao rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-02-01T10:00:00</untitled-ontology-26:dataCriacao>
+        <rdfs:comment xml:lang="pt-br">Registro de entrevista clínica inicial do paciente João Silva, contendo histórico de saúde queixas principais.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">Anamnese</rdfs:label>
+        <rdfs:label xml:lang="en">Anamnesis</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutorizacaoUsoDadosPesquisaProjetoAlfa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#AutorizacaoUsoDadosPesquisaProjetoAlfa">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <untitled-ontology-26:dataConsentimento>2023-05-10</untitled-ontology-26:dataConsentimento>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Cid10I10HipertensaoEssencial -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Cid10I10HipertensaoEssencial">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoInternacionalDeDoencasCid"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Cid119B710DiabetesMellitusTipo1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Cid119B710DiabetesMellitusTipo1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoInternacionalDeDoencasCid"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ConsentimentoJoaoSilvaTratamentoDados20240301 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ConsentimentoJoaoSilvaTratamentoDados20240301">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <untitled-ontology-26:dataConsentimento>2024-03-01</untitled-ontology-26:dataConsentimento>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ContratoPrestacaoServicosMedicosNumero2024Xyz -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ContratoPrestacaoServicosMedicosNumero2024Xyz">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DiagnosticoHipertensaoArterialCid110 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DiagnosticoHipertensaoArterialCid110">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoalSensivel"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DrCarlosAlmeida -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DrCarlosAlmeida">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <untitled-ontology-26:eResponsavelPor rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioMariaSilva"/>
+        <untitled-ontology-26:nome>Carlos Almeida</untitled-ontology-26:nome>
+        <rdfs:comment xml:lang="pt-br">Profissional de saúde (médico) responsável pelo acompanhamento clínico e pela integridade dos registros no PEP.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">Dr. Carlos Almeida</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DrJulianaMendesCrmmg67890 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DrJulianaMendesCrmmg67890">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <untitled-ontology-26:especialidade>Clínica Geral</untitled-ontology-26:especialidade>
+        <untitled-ontology-26:nome>Juliana Mendes</untitled-ontology-26:nome>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EletrocardiogramaMariaSouza20230901 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EletrocardiogramaMariaSouza20230901">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+        <rdfs:label xml:lang="en">eletrocardiograma20230901</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EmailMariaSilva -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EmailMariaSilva">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadoPessoal"/>
+        <rdfs:comment xml:lang="pt-br">Instância representando o endereço de correio eletrônico da paciente Maria Silva para fins de comunicação e autenticação.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">E-mail</rdfs:label>
+        <rdfs:label xml:lang="en">Email</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EnfRobertaCostaCoreNsp123456 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EnfRobertaCostaCoreNsp123456">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProfissionalDeSaude"/>
+        <untitled-ontology-26:especialidade>Enfermagem</untitled-ontology-26:especialidade>
+        <untitled-ontology-26:nome>Roberta Costa</untitled-ontology-26:nome>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#FotoLesaoCutaneaConsultaZ -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#FotoLesaoCutaneaConsultaZ">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#GlicemiaJejum95MgdlExame456 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#GlicemiaJejum95MgdlExame456">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadosClinicos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#HospitalRegionalAlfa -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#HospitalRegionalAlfa">
+        <untitled-ontology-26:nome>Hospital Regional Alfa</untitled-ontology-26:nome>
+        <rdfs:comment xml:lang="pt-br">Instituição de saúde regional que compartilha dados clínicos para garantir a continuidade da assistência.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">Hospital Regional Alfa</rdfs:label>
+        <rdfs:label xml:lang="en">Hospital Regional Alpha</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#IdpGovBr -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#IdpGovBr">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao"/>
+        <untitled-ontology-26:nome>Provedor de Identidade Gov.br</untitled-ontology-26:nome>
+        <rdfs:comment xml:lang="pt-br">Serviço de autenticação centralizado do governo brasileiro utilizado para verificação de identidade digital.</rdfs:comment>
+        <rdfs:label xml:lang="en">Gov.br Identity Provider</rdfs:label>
+        <rdfs:label xml:lang="pt-br">Provedor de Identidade Gov.br</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#LogRegistro001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#LogRegistro001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Auditoria"/>
+        <untitled-ontology-26:dataAuditoria rdf:datatype="http://www.w3.org/2001/XMLSchema#dateTime">2024-02-01T11:00:00</untitled-ontology-26:dataAuditoria>
+        <rdfs:comment xml:lang="pt-br">Registro de auditoria que documenta uma operação de acesso ou modificação em dados pessoais.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">Log de Registro</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#MariaSilva -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#MariaSilva">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Paciente"/>
+        <untitled-ontology-26:eTitularDe rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EmailMariaSilva"/>
+        <untitled-ontology-26:genero>Feminino</untitled-ontology-26:genero>
+        <untitled-ontology-26:idProntuario rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">233445</untitled-ontology-26:idProntuario>
+        <rdfs:comment xml:lang="pt-br">Instância da classe Paciente representando uma pessoa física titular de dados pessoais em um contexto de saúde.</rdfs:comment>
+        <rdfs:label xml:lang="en">Maria Silva</rdfs:label>
+        <rdfs:label xml:lang="pt-br">Maria Silva</rdfs:label>
+    </owl:NamedIndividual>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NegativePropertyAssertion"/>
+        <owl:sourceIndividual rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#MariaSilva"/>
+        <owl:assertionProperty rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#trata"/>
+        <owl:targetIndividual rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EmailMariaSilva"/>
+    </rdf:Description>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PoliticaPrivacidadeClinicaXyzv12023 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PoliticaPrivacidadeClinicaXyzv12023">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PoliticaDePrivacidade"/>
+        <untitled-ontology-26:versao>v1_2023</untitled-ontology-26:versao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PressaoArterial120x80MmhgConsulta01 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PressaoArterial120x80MmhgConsulta01">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DadosClinicos"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioMariaSilva -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioMariaSilva">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ProntuarioEletronicoDoPaciente"/>
+        <untitled-ontology-26:registraInformacao rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DiagnosticoHipertensaoArterialCid110"/>
+        <untitled-ontology-26:registraInformacao rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#EmailMariaSilva"/>
+        <rdfs:comment xml:lang="pt-br">Conjunto de documentos e informações clínicas organizadas de forma eletrônica pertencentes à paciente Maria Silva.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">Prontuario Maria Silva</rdfs:label>
+        <rdfs:label xml:lang="pt-br">Prontuário de Maria Silva</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RadiografiaToraxJoaoSilva20231015 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RadiografiaToraxJoaoSilva20231015">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+        <rdfs:label xml:lang="en">radiografiatorax20231015</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelatorioImpacto2024001 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelatorioImpacto2024001">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+        <untitled-ontology-26:numeroProtocolo>RIPD-2024-001</untitled-ontology-26:numeroProtocolo>
+        <rdfs:comment xml:lang="pt-br">Documento de conformidade (RIPD) que analisa os riscos e medidas de segurança no tratamento de dados sensíveis.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">Relatório de Impacto</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RessonanciamagneticaCerebralpacienteY -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RessonanciamagneticaCerebralpacienteY">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#DocumentoMultimidia"/>
+        <rdfs:label xml:lang="en">prontuariomariasilva</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SisHospitalClinicas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SisHospitalClinicas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacoesEmSaude"/>
+        <untitled-ontology-26:versao></untitled-ontology-26:versao>
+        <rdfs:comment xml:lang="pt-br">Instância de Sistema de Informações em Saúde representando a plataforma tecnológica utilizada pelo Hospital das Clínicas.</rdfs:comment>
+        <rdfs:label xml:lang="pt-br">SIS Hospital das Clínicas</rdfs:label>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoConsentimentoCirurgiaPacienteId55520231101 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoConsentimentoCirurgiaPacienteId55520231101">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Consentimento"/>
+        <untitled-ontology-26:dataConsentimento>2023-11-01</untitled-ontology-26:dataConsentimento>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoUsoAppSaudeDigitalV21 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoUsoAppSaudeDigitalV21">
+        <rdf:type rdf:resource="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoDeUso"/>
+        <untitled-ontology-26:versao>v2.1</untitled-ontology-26:versao>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotations
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado_anonimizado">
+        <rdfs:comment xml:lang="pt-br">Dado anonimizado é qualquer dado pessoal que, submetido a meios técnicos razoáveis, passe a não mais identificar ou a proporcionar a identificação de uma pessoa natural, direta ou indiretamente, de maneira definitiva e irreversível.</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado anonimizado</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado_pessoal">
+        <rdfs:comment xml:lang="pt-br">A LGPD adota um conceito aberto de dado pessoal, definido como a informação relacionada a uma pessoa natural identificada ou identificável.</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado pessoal</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado_pseudonimizado">
+        <rdfs:comment xml:lang="pt-br">Dado anonimizado é qualquer dado pessoal que, submetido a meios técnicos razoáveis, passe a não mais identificar ou a proporcionar a identificação de uma pessoa natural, direta ou indiretamente, de maneira definitiva e irreversível.</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado pseudonimizado</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Dado_sensivel">
+        <rdfs:comment xml:lang="pt-br">Dado pessoal sobre origem racial ou étnica, convicção religiosa, opinião política, filiação a sindicato ou a organização de caráter religioso, filosófico ou político, dado referente à saúde ou à vida sexual, dado genético ou biométrico, quando vinculado a uma pessoa natural. (Art. 5º, inciso II).</rdfs:comment>
+        <rdfs:isDefinedBy>https://lgpd.ufsc.br/duvidas-frequentes/#dir001</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">dado sensivel</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento_multimidia">
+        <rdfs:comment xml:lang="pt-br">o PEP é um documento multimídia, haja vista que em sua estrutura podem ser encontrados textos verbais e não verbais (sons- batidas do coração, imagens e símbolos).</rdfs:comment>
+        <rdfs:isDefinedBy>https://periodicos.ufsc.br/index.php/eb/article/view/1518-2924.2006v11n21p34/329</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">documento multimidia</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Documento_regulador">
+        <rdfs:label xml:lang="pt-br">documento regulador</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SistemaDeInformacao_da_atencao_basica">
+        <rdfs:comment xml:lang="pt-br">O SIAB foi criado com a finalidade de ser um instrumento coordenador dos demais sistemas locais de saúde. Distinguia-se por retratar alguns fatores, como a realidade socioeconômica, situação de adoecimento, morte da população do território, mensuração dos serviços e das atividades de saúde e, além disso, ajudar no monitoramento da situação de saúde do território das áreas geográficas, funcionando também como vigilante epidemiológico de saúde.</rdfs:comment>
+        <rdfs:isDefinedBy>https://teses.usp.br/teses/disponiveis/22/22133/tde-23102019-170743/publico/CAROLINAGRIGOLATOVIOLA.pdf</rdfs:isDefinedBy>
+        <rdfs:label xml:lang="pt-br">sistema de informacao da atencao basica</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#preserva">
+        <rdfs:label xml:lang="pt-br">preserva</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#protege">
+        <rdfs:label xml:lang="pt-br">protege</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#requer">
+        <rdfs:label xml:lang="pt-br">requer</rdfs:label>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#supervisiona">
+        <rdfs:label xml:lang="pt-br">supervisiona</rdfs:label>
+    </rdf:Description>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Autenticidade"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#Confidencialidade"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PrivacyByDesign"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SegurancaDaInformacao"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#SigiloProfissional"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CodigoDeEticaMedica"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#LeiGeralDeProtecaoDeDadosPessoais"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PoliticaDePrivacidade"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TermoDeUso"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#CompartilhamentoDeDado"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#InventarioDeDadoPessoal"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#TratamentoDeDadoPessoal"/>
+        </owl:members>
+    </rdf:Description>
+    <rdf:Description>
+        <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
+        <owl:members rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#ComunicacaoClinica"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PesquisaClinica"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#PesquisaEmSaude"/>
+            <rdf:Description rdf:about="http://www.semanticweb.org/ynara/ontologies/2025/4/untitled-ontology-26#RelacaoMedicoPaciente"/>
+        </owl:members>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
